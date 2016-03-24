@@ -3,7 +3,7 @@
 
 ##### Artefatos
 
->>[Manual de Usuário]
+>>[Manual de Usuário](Manual De Usuário)
 
 >**Projeto**
 
@@ -11,7 +11,7 @@
 
 >> [Glossário](Glossário)
 
->> [Requisitos e rastreabilidade]
+>> [Requisitos e rastreabilidade](Requisitos e Rastreabilidade)
 
 >> [Plano de Desenvolvimento de Software]
 
@@ -44,6 +44,6 @@
 Membro|Usuário no git
 ------------ | -------------
 João Guilherme|[@joaaogui] 
-Alex Cortes|[@ealexcortes]
+Alex Cortes|[@alexcortes]
 Cristiano Costa|[@cristianocs]
 
