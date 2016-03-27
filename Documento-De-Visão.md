@@ -17,6 +17,7 @@ O objetivo do cocumento é analisar e definir necessidades e características ge
 ###1.2 Siglas
 
 GDF - Governo Do Distrito Federal
+
 SGP - Sistema De Gerenciamento De Pessoal
 
 ## 2. Posicionamento
