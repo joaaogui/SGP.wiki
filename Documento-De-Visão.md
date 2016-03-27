@@ -2,6 +2,12 @@
 
 ## Histórico da Revisão
 
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+27/03/2016|1.0|Criação do documento|João Guilherme
+
+{{toc}} 
+
 ## 1. Introdução 
 
 Este documento tem como finalidade, definir e coletar as caracteristicas e necessidades gerais do SGP (Sistema de Gerenciamento de Pessoal). Com o foco em mostrar o problema que vai solucionar e as necessidades do usuário a serem resolvidas, o documento dá uma visão geral do sistema e fornece uma visão geral do sistema para quem o lê.
