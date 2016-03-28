@@ -1,13 +1,32 @@
-#Glossário
+## Histórico de versão
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|28/03/2016|1.0|Versão Inicial|Cristiano Costa|
+
+## Introdução
+
+### Finalidade
+Este documento tem como finalidade elucidar termos técnicos ou específicos ao domínio, relevantes ao entendimento do contexto e da documentação.
+
+### Escopo
+Os termos descritos neste documento dizem respeito ao Sistema de Gerenciamento de Pessoal.
+
+### Visão Geral
+No restante do documento serão indicados os termos relevantes para o entendimento do domínio e suporte à leitura do restante da documentação. Tais termos serão indicados em ordem alfabética, e classificados em duas seções, termos do domínio e termos técnicos.
+
+## Definições
+
+### Termos do Domínio
+
+**CE** - sigla para Centro De Ensino.
 
 **GDF** - sigla para o Governo Do Distrito Federal.
 
 **SGP** - sigla para Sistema De Gerenciamento De Pessoal.
 
-**CE** - sigla para Centro De Ensino.
+**SIGEPE** - sigla para Sistema de Gestão de Pessoas do Governo Federal.
 
 **SISAP** - sigla para ...
-
-**SIGEPE** - sigla para Sistema de Gestão de Pessoas do Governo Federal.
 
 **UniversalRH** - software autoral para controle de gestão de pessoal.
