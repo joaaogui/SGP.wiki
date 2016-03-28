@@ -108,6 +108,22 @@ Manutenibilidade   |X|X|✓|✓
 Pago               |✓|X|✓|X
 Acesso total       |X|X|✓|✓
 
+#### 3.7.2 Solução atual no setor
+
+No setor administrativo do CE em questão já foi usado o SISAP, no qual o uso foi descontinuado pelo fato de ser um software pago que se tornou um fardo para a setor, que não poderia continuar existindo. Além disso, outros problemas relatados pelos usuários do sistema em questão foram:
+
+* Interface totalmente não intuitiva, dificultando o trabalho
+* O desenvolvedor do sistema não prestava suporte, ou seja, todas as vezes que foram reportados erros ou sugeridas soluções, nada foi feito.
+* Software pago, e não existe suporte
+
+Hoje é usado o SIGEPE, um sistema do próprio GDF, porém são relatados os seguintes problemas:
+
+* Sistema depende de internet, como as quedas de internet são constantes no CE, existe uma perda muito grande de horas trabalhadas quando tais eventos ocorrem
+* Sistema totalmente fechado, ou seja, não é possível editar o cadastro de um funcionário diretamente pelo sistema, sendo necessário passar por uma burocracia muito grande pela regional de ensino, muitas vezes não resolvendo o problema.
+
+Considerando todos os defeitos dos softwares já citados, o SGP vem com a proposta de sanar esses erros em seu sistema, além de executar todas as necessidades do cliente.
+
+ 
 
 ## 4. Visão Geral Do Produto
 
