@@ -131,7 +131,7 @@ O SGP servirá como base para o controle dos funcionários para o setor administ
 
 ## 5. Recursos do Produto
 
-5.1 Cadastrar e manter todos os funcionários do CE - Funcionalidade que possibilita o cadastre e manutenção dos dados dos profissionais
-5.2 Cadastrar Eventos - Recurso que diz respeito aos lançamentos dos eventos em nome de cada profissional
-5.3 Gerar Folha De Ponto - Recurso que possibilita a geração automática das folhas de ponto, já com os lançamentos de eventos inseridos na mesma
-5.4 Gerar Listagens - Recurso no qual se prevê que se gere listas pré-programadas de acordo com as necessidades do cliente 
+###5.1 Cadastrar e manter todos os funcionários do CE - Funcionalidade que possibilita o cadastre e manutenção dos dados dos profissionais
+###5.2 Cadastrar Eventos - Recurso que diz respeito aos lançamentos dos eventos em nome de cada profissional
+###5.3 Gerar Folha De Ponto - Recurso que possibilita a geração automática das folhas de ponto, já com os lançamentos de eventos inseridos na mesma
+###5.4 Gerar Listagens - Recurso no qual se prevê que se gere listas pré-programadas de acordo com as necessidades do cliente 
