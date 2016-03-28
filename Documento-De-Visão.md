@@ -15,7 +15,10 @@ Este documento tem como finalidade, definir e coletar as caracteristicas e neces
 
 O objetivo do documento é analisar e definir necessidades e características gerais do SGP, concentrando-as em um lugar só. Concentra-se nas necessidades apontadas pelos usuários do sistema, Sendo um espelho do que deve ser o software, e podendo ser alterado durante a produção do mesmo.
 
-###1.2 Siglas
+### 1.2 Escopo
+
+O SGP vem com o escopo de atender as necessidades da área administrativa, conhecida em outros lugares como RH, do Centro de Ensino 3 fundamental de brasília, com os recursos principais sendo o cadastro e manuntenção de todo o pessoal do colégio, além de lançar eventos(Abonos, férias, licenças) no nome de cada profissional, e principalmente a geração de folha de ponto ao final de cada mês. 
+### 1.3 Siglas
 
 GDF - Governo Do Distrito Federal
 
@@ -40,7 +43,7 @@ Para|Centro Educacional(Área Administrativa)
 -----|------------------------------
 Quem|Necessita de uma gerencia relacionada ao pessoal que trabalha no CE
 O| SGP
-Que|Fará a manunteção de todo o pessoal do CE, lançando eventos nos nomes dos mesmos e gerando folhas de ponto 
+Que|Fará a manutenção de todo o pessoal do CE, lançando eventos nos nomes dos mesmos e gerando folhas de ponto 
 Ao contrário de|SISAP
 Nosso produto|Será um sistema que adequará prioritariamente as necessidades do CE em questão, tendo sua interface gráfica e funcionalidades voltadas principalmente para esse cliente em questão. 
 
@@ -48,7 +51,17 @@ Nosso produto|Será um sistema que adequará prioritariamente as necessidades do
 
 ### 3.1 Resumo dos Envolvidos
 
+Nome|Descrição|Responsabilidades
+----|---------|------------------------------------------------------
+Alunos de Desenho|Membros da equipe de desenvolvimento|Desenvolver o sistema, Assegurar que o sistema cumprirá com o requirido pelo cliente  
+Administrativo Do CE|Usuário principal do sistema|Cliente e usuário do sistema a ser feito
+Milene Serrano|Orientadora e avaliadora do projeto|Monitorar o andamento do projeto,Avaliar o projeto e o produto
+
 ### 3.2 Resumo dos Usuários
+
+Nome|Descrição|Responsabilidades
+----|---------|------------------------------------------------------
+Assistente Administrativo e Apoio Técnico Administrativo|Funcionários envolvidos na área administrativa do colégio|Mesmo tendo denominações de cargo diferentes, os dois tem as mesmas responsabilidades em relação ao sistema, não havendo uma relação de hierarquia direta, em relação ao sistema.
 
 ### 3.3 Ambiente do Usuário
 
@@ -60,7 +73,7 @@ Nosso produto|Será um sistema que adequará prioritariamente as necessidades do
 
 ### 3.8 Alternativas e Concorrência
 
-**SISAP** - <Inserir Sigla> é um programa pago, feito por terceiros, que satisfazia a necessidade dos usuários, porém existiam muitos problemas com o software e não havia nenhuma manutenção ou contato com o desenvolvedor.
+**SISAP** - <Inserir Sigla> Programa pago, feito por terceiros, que satisfazia a necessidade dos usuários, porém existiam muitos problemas com o software e não havia nenhuma manutenção ou contato com o desenvolvedor.
 
 **SIGEPE** - Sistema do próprio GDF, feito especialmente para esse fim, porém, por ser um sistema muito grande, feito para todas as escolas do DF, não existe um controle total do assistente administrativo em relação ao sistema, portanto, caso ocorra um erro, ou exista alguma informação errada, existe uma burocracia muito grande para se resolver, sendo possível também que o problema não seja resolvido.
 
