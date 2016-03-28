@@ -5,7 +5,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/03/2016|1.0|Criação do documento|João Guilherme
-28/03/2016|1.0|Preenchendo alternativas e concorrência|João Guilherme
+28/03/2016|1.1|Preenchendo alternativas e concorrência|João Guilherme
 
 ## 1. Introdução 
 
