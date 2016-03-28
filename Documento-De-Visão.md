@@ -65,13 +65,33 @@ Assistente Administrativo e Apoio Técnico Administrativo|Funcionários envolvid
 
 ### 3.3 Ambiente do Usuário
 
+Os usuários utilizam o sistema em máquinas presentes no setor em que se encontra o administrativo, sendo que essas máquinas operam com windows 7. 
+
+As funções podem ser executadas por uma pessoa por vez. hoje, as funções são feitas em papel e planilhas no word e excel.
+
 ### 3.4 Perfis dos Envolvidos
+
+Departamento Administrativo
+
+**Descrição**|Departamento que utilizará o sistema, cadastrando, incluindo eventos e gerando folha de ponto
+**Tipo**|Membros da equipe de desenvolvimento
+**Responsabilidades**|Responsável por executar todas as funções do sistema
+**Critério De Sucesso**|Conseguir executar cadas uma das funcionalidades de forma correta, e obter, no fim do mês, a folha de ponto com todos os detalhes.
+**Envolvimento**|Fornece todos os requisitos do sistema, além de dar feedbacks depois de o sistema ser implantado
 
 ### 3.5 Perfis dos Usuários
 
 ### 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
 
-### 3.8 Alternativas e Concorrência
+Necessidade|Problema|Prioridade|Solução Atual|Soluções Propostas
+-----------|--------|----------|-------------|------------------
+Cadastrar e manter todos os funcionários do CE|Ineficácia no cadastro e possibilidade de erro mais alta |Alta|Software do governo e fichas de cada profissional em papel|Sistema que cadastre e mantenha os dados dos profissionais
+Cadastrar Eventos|Ineficácia no cadastro e dificuldade de manter controle de todos os eventos|Alta|Lançamentos feitos em fichas de cada funcionário|Sistema no qual possa ser feito os lançamentos em nome de cada funcionário
+Gerar Folha De Ponto|Folha de ponto gerada a mão, sem nenhum controle, podendo ocasionar erros|Alta|Feita a mão, com os lançamentos sendo inseridos pelo servidor|Sistema que possibilite a geração automática das folhas de ponto, já com os lançamentos de eventos inseridos na mesma
+
+
+
+### 3.7 Alternativas e Concorrência
 
 **SISAP** - <Inserir Sigla> Programa pago, feito por terceiros, que satisfazia a necessidade dos usuários, porém existiam muitos problemas com o software e não havia nenhuma manutenção ou contato com o desenvolvedor.
 
