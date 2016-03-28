@@ -5,6 +5,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/03/2016|1.0|Criação do documento|João Guilherme
+28/03/2016|1.0|Preenchendo alternativas e concorrência|João Guilherme
 
 ## 1. Introdução 
 
@@ -12,7 +13,7 @@ Este documento tem como finalidade, definir e coletar as caracteristicas e neces
 
 ### 1.1 Objetivo
 
-O objetivo do cocumento é analisar e definir necessidades e características gerais do SGP, concentrando-as em um lugar só. Concentra-se nas necessidades apontadas pelos usuários do sistema, Sendo um espelho do que deve ser o software, e podendo ser alterado durante a produção do mesmo.
+O objetivo do documento é analisar e definir necessidades e características gerais do SGP, concentrando-as em um lugar só. Concentra-se nas necessidades apontadas pelos usuários do sistema, Sendo um espelho do que deve ser o software, e podendo ser alterado durante a produção do mesmo.
 
 ###1.2 Siglas
 
@@ -20,11 +21,28 @@ GDF - Governo Do Distrito Federal
 
 SGP - Sistema De Gerenciamento De Pessoal
 
+CE - Centro De Ensino
+
 ## 2. Posicionamento
 
 ### 2.1 Descrição Do Problema
 
+O problema de|Ineficácia na gestão de pessoal
+-------------|-------------------------------------
+afeta|Equipe diretiva e professores inseridos no contexto do CE
+cujo impacto é|Perda de tempo hábil dos servidores e possível perda de documentos|
+uma boa solução seria|Um sistema para a gerência de todo o pessoal do CE
+
+
 ### 2.2 Sentença de Posição do Produto
+
+Para|Centro Educacional(Área Administrativa)
+-----|------------------------------
+Quem|Necessita de uma gerencia relacionada ao pessoal que trabalha no CE
+O| SGP
+Que|Fará a manunteção de todo o pessoal do CE, lançando eventos nos nomes dos mesmos e gerando folhas de ponto 
+Ao contrário de|SISAP
+Nosso produto|Será um sistema que adequará prioritariamente as necessidades do CE em questão, tendo sua interface gráfica e funcionalidades voltadas principalmente para esse cliente em questão. 
 
 ## 3. Descrições dos Envolvidos e dos Usuários
 
@@ -42,7 +60,17 @@ SGP - Sistema De Gerenciamento De Pessoal
 
 ### 3.8 Alternativas e Concorrência
 
+**SISAP** - <Inserir Sigla> é um programa pago, feito por terceiros, que satisfazia a necessidade dos usuários, porém existiam muitos problemas com o software e não havia nenhuma manutenção ou contato com o desenvolvedor.
+
+**SIGEPE** - Sistema do próprio GDF, feito especialmente para esse fim, porém, por ser um sistema muito grande, feito para todas as escolas do DF, não existe um controle total do assistente administrativo em relação ao sistema, portanto, caso ocorra um erro, ou exista alguma informação errada, existe uma burocracia muito grande para se resolver, sendo possível também que o problema não seja resolvido.
+
+**UniversalRH** - Programa também é pago, com um preço impraticável e incoerente com as necessidades do usuário em questão.
+
+
+
 ## 4. Visão Geral Do Produto
+
+O SGP
 
 ### 4.1 Perspectiva do Produto
 
@@ -51,4 +79,3 @@ SGP - Sistema De Gerenciamento De Pessoal
 ### 4.3 Suposições e Dependências
 
 ## 5. Recursos do Produto
-
