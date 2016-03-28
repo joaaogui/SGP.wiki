@@ -101,6 +101,7 @@ Gerar Listagens| Impossibilidade de gerar listas de acordo com a vontade do serv
 **UniversalRH** - Programa também é pago, com um preço impraticável e incoerente com as necessidades do usuário em questão.
 
      ----          |SISAP|SIGEPE|UniversalRH| **SGP**
+-----------|--------|----------|-------------|------------------
 Interface Intuitiva|Não|Não|Não|Sim
 Manutenibilidade   |Não|Não|Sim|Sim
 Pago               |Sim|Não|✓|Não
