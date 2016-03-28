@@ -88,6 +88,7 @@ Necessidade|Problema|Prioridade|Solução Atual|Soluções Propostas
 Cadastrar e manter todos os funcionários do CE|Ineficácia no cadastro e possibilidade de erro mais alta |Alta|Software do governo e fichas de cada profissional em papel|Sistema que cadastre e mantenha os dados dos profissionais
 Cadastrar Eventos|Ineficácia no cadastro e dificuldade de manter controle de todos os eventos|Alta|Lançamentos feitos em fichas de cada funcionário|Sistema no qual possa ser feito os lançamentos em nome de cada funcionário
 Gerar Folha De Ponto|Folha de ponto gerada a mão, sem nenhum controle, podendo ocasionar erros|Alta|Feita a mão, com os lançamentos sendo inseridos pelo servidor|Sistema que possibilite a geração automática das folhas de ponto, já com os lançamentos de eventos inseridos na mesma
+Gerar Listagens| Impossibilidade de gerar listas de acordo com a vontade do servidor|Média|Não existe|Um sistema que gere listas pré-programadas de acordo com as necessidades do cliente 
 
 
 
@@ -99,16 +100,20 @@ Gerar Folha De Ponto|Folha de ponto gerada a mão, sem nenhum controle, podendo 
 
 **UniversalRH** - Programa também é pago, com um preço impraticável e incoerente com as necessidades do usuário em questão.
 
+     ----          |SISAP|SIGEPE|UniversalRH| **SGP**
+Interface Intuitiva|Não|Não|Não|Sim
+Manutenibilidade   |Não|Não|Sim|Sim
+Pago               |Sim|Não|✓|Não
+Acesso total       |Não|Não|✓|✓
 
 
 ## 4. Visão Geral Do Produto
 
-O SGP
-
-### 4.1 Perspectiva do Produto
-
-### 4.2 Resumo dos Recursos
-
-### 4.3 Suposições e Dependências
+O SGP servirá como base para o controle dos funcionários para o setor administrativo, cadastrando e mantendo todas as informações sobre os funcionários, lançando eventos , gerando folha de ponto e gerando listagens variadas.
 
 ## 5. Recursos do Produto
+
+5.1 Cadastrar e manter todos os funcionários do CE - Funcionalidade que possibilita o cadastre e manutenção dos dados dos profissionais
+5.2 Cadastrar Eventos - Recurso que diz respeito aos lançamentos dos eventos em nome de cada profissional
+5.3 Gerar Folha De Ponto - Recurso que possibilita a geração automática das folhas de ponto, já com os lançamentos de eventos inseridos na mesma
+5.4 Gerar Listagens - Recurso no qual se prevê que se gere listas pré-programadas de acordo com as necessidades do cliente 
