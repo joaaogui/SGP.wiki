@@ -34,8 +34,11 @@ Segue abaixo o planejamento das datas de início e fim das iterações. As ativi
 |8|13/06/2016|26/06/2016|
 
 *04/04/2016 - Entrega Parcial 1
+
 *06/05/2016 - Entrega Parcial 2
+
 *30/05/2016 - Entrega Parcial 3
+
 *24/06/2016 - Entrega Final
 
 ###Cronograma
