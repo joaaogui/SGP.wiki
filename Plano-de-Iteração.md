@@ -42,7 +42,7 @@ Segue abaixo o planejamento das datas de início e fim das iterações. As ativi
 ****24/06/2016 - Entrega Final
 
 ###Cronograma
-
+O cronograma com as atividades detalhadas localiza-se no seguinte link: https://drive.google.com/file/d/0B0X7569LFuLKZEJRLU96ajBxZmc/view?usp=sharing
 
 ### Feedback das Iterações
 
