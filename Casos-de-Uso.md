@@ -28,7 +28,7 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 
 ##2. Diagrama de Caso de Uso
 
-![](https://drive.google.com/file/d/0B0X7569LFuLKLTFnY01zaWVfRGM/view?usp=sharing)
+![UserCase](http://i.imgur.com/rgrQVVA.jpg)
 
 ##3. Especificação dos Casos de Uso
 "Especificação UC11"
