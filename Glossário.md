@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |28/03/2016|1.0|Versão Inicial|Cristiano Costa|
+|29/03/2016|1.1|Incluisão de novas definições|Alex Alves|
 
 ## Introdução
 
@@ -21,15 +22,23 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 
 **CE** - sigla para Centro De Ensino.
 
+
 **GDF** - sigla para o Governo Do Distrito Federal.
+
 
 **SGP** - sigla para Sistema De Gerenciamento De Pessoal.
 
+
 **SIGEPE** - sigla para Sistema de Gestão de Pessoas do Governo Federal.
+
 
 **SISAP** - sigla para ...
 
+
 **UniversalRH** - software autoral para controle de gestão de pessoal.
 
+
 **Evento** - Ação que o usuário do sistema pode cadastrar para o funcionário da escola. Os eventos são pré definidos, e cada evento é tratado de uma forma.
-           -Ex: O funcionário utilizou o abono(evento). O sistema deve validar se o funcionário ainda tem direito ao abono(máximo de 4 por ano), se sim, o sistema preenche "ABONO" no dia referente.
+          
+       -Ex: O funcionário utilizou o abono(evento). O sistema deve validar se o funcionário ainda tem 
+        direito ao abono(máximo de 4 por ano), se sim, o sistema preenche "ABONO" no dia referente.
