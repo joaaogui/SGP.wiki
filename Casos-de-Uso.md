@@ -16,6 +16,7 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 ##1.1 Identificação dos Casos de Uso
 
 |_.Id|_.Nome|
+|------|----|
 |UC01|Cadastrar Funcionário|
 |UC02|Cadastrar Evento|
 |UC03|Editar Funcionário|
