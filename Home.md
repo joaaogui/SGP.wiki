@@ -10,7 +10,7 @@
 
 >> [Documento de Visão](Documento De Visão)
 
->> [Casos de Uso](Casos de Uso)
+>> [Especificação de Casos de Uso](Especificação de Casos de Uso)
 
 >> [Glossário](Glossário)
 
