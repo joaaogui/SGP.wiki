@@ -4,6 +4,7 @@
 |----|------|---------|-----|
 |28/03/2016|1.0|Versão Inicial|Cristiano Costa|
 |29/03/2016|1.1|Incluisão de novas definições|Alex Alves|
+|30/03/2016|1.2|Corrigindo erros e adicionando sigla|João Guilherme|
 
 ## Introdução
 
