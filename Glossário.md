@@ -29,6 +29,8 @@ No restante do documento serão indicados os termos relevantes para o entendimen
         direito ao abono(máximo de 4 por ano), se sim, o sistema preenche "ABONO" no dia referente.
 
 
+**Folha de Ponto** - Tabela impressa, onde os funcionários devem assinar nas linhas dos dias que estiveram presentes e informar o horário de entrada e de saída.
+
 **Funcionário** - É qualquer pessoa que trabalhe na escola.
 
                 -Ex: Professores, funcionários administrativos, diretor...
