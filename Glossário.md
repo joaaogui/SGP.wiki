@@ -26,7 +26,7 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 **Evento** - Ação que o usuário do sistema pode cadastrar para o funcionário da escola. Os eventos são pré definidos, e cada evento é tratado de uma forma.
       
            -Ex: O funcionário utilizou o abono(evento). O sistema deve validar se o funcionário ainda tem 
-        direito ao abono(máximo de 4 por ano), se sim, o sistema preenche "ABONO" no dia referente.
+        direito ao abono(máximo de 5 por ano), se sim, o sistema preenche "ABONO" no dia referente.
 
 
 **Folha de Ponto** - Tabela impressa, onde os funcionários devem assinar nas linhas dos dias que estiveram presentes e informar o horário de entrada e de saída.
@@ -45,7 +45,7 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 **SIGEPE** - sigla para Sistema de Gestão de Pessoas do Governo Federal.
 
 
-**SISAP** - sigla para ...
+**SISAP** - sigla para Sistema De Administração De Pessoas
 
 
 **Supervisor Administrativo** - É o usuário primário do sistema. Responsável por manter o controle dos Eventos dos funcinários da escola.
