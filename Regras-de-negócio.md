@@ -36,4 +36,12 @@ Nome Do Conjuge|Texto|Não| -
 Nome Do Pai|Texto|Não| -
 Nome Da Mãe|Texto|Não| -
 
+##### Campos de cadastro de profissional (Dados Academicos)
+Campo| Formato| Obrigatório | Padrão
+-----------|----------------|-----------------|---------------------- 
+Escolaridade|Texto|Sim| -
+Curso|Texto|Não|-
+Licenciatura|Texto|Sim|Sim/Não
+Instituição|Texto|Não| -
+Pós Graduação|Texto|Sim|Nenhum/Especialização/Mestrado/Doutorado
 
