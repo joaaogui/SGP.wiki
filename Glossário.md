@@ -23,6 +23,17 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 **CE** - sigla para Centro De Ensino.
 
 
+**Evento** - Ação que o usuário do sistema pode cadastrar para o funcionário da escola. Os eventos são pré definidos, e cada evento é tratado de uma forma.
+      
+           -Ex: O funcionário utilizou o abono(evento). O sistema deve validar se o funcionário ainda tem 
+        direito ao abono(máximo de 4 por ano), se sim, o sistema preenche "ABONO" no dia referente.
+
+
+**Funcionário** - É qualquer pessoa que trabalhe na escola.
+
+                -Ex: Professores, funcionários administrativos, diretor...
+
+
 **GDF** - sigla para o Governo Do Distrito Federal.
 
 
@@ -35,18 +46,12 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 **SISAP** - sigla para ...
 
 
-**UniversalRH** - software autoral para controle de gestão de pessoal.
-
-
-**Funcionário** - É qualquer pessoa que trabalhe na escola.
-
-                -Ex: Professores, funcionários administrativos, diretor...
-
-
 **Supervisor Administrativo** - É o usuário primário do sistema. Responsável por manter o controle dos Eventos dos funcinários da escola.
 
 
-**Evento** - Ação que o usuário do sistema pode cadastrar para o funcionário da escola. Os eventos são pré definidos, e cada evento é tratado de uma forma.
-      
-           -Ex: O funcionário utilizou o abono(evento). O sistema deve validar se o funcionário ainda tem 
-        direito ao abono(máximo de 4 por ano), se sim, o sistema preenche "ABONO" no dia referente.
+**UniversalRH** - software autoral para controle de gestão de pessoal.
+
+
+
+
+
