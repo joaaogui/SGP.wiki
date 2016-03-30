@@ -1,4 +1,4 @@
-#Modelo e Especificação de Caso de Uso
+Especificação de Caso de Uso
 
 ##Histórico de Revisões
 
