@@ -1,24 +1,24 @@
-1. Introdução
+## 1. Introdução
 
 Este documento define as Regras de Negócios aplicáveis ao negócio.Regras referentes ao Sistema De Gerenciamento De Pessoal (SGP).
 
-1.1 Finalidade
+### 1.1 Finalidade
 
 O documento agrupará todas as regras do CE aplicáveis ao projeto, a fim de guiar o andamento do projeto pelos desenvolvedores.
 
-1.2 Referências
+### 1.2 Referências
 
 Documento de Visão
 
-1.4 Visão Geral
+### 1.3 Visão Geral
 
 Este documento apresenta todas as regras de negócio que devem compor o produto e elas estão divididas em categorias que compõem o sistema.
 
-2. Definições
+## 2. Definições
 
 Aqui se encontram todas as regras de negócio do sistema, serão divididas pelas áreas que afetam e cada regra terá como RMXX, sendo "XX" o número da mesma.
 
-2.1 Profissionais
+### 2.1 Profissionais
 
 ----|----
 RN01|Os profissionais cadastrados devem ter todos os dados obrigatórios contidos nas áreas de Dados Funcionais, Dados Complementares, Dados Acadêmicos e Atuação
@@ -77,13 +77,13 @@ Campo| Formato| Obrigatório | Padrão
 -----------|----------------|-----------------|---------------------- 
 ||||
 
-2.2 Eventos
+### 2.2 Eventos
 
 RN03|No caso de o evento ser **Abono Anual**, só podem ser lançados 5 por ano para cada profissional
 RN04|Em caso de o evento ser **Atestado Médico**, ele só pode ter duração de no máximo 3 dias e só poderá ser lançado 1 vez a cada bimestre
 RN05|Devem estar disponíveis para lançamento todos os eventos presentes abaixo no tópico **Lista De Eventos** 
 
-Lista De Eventos
+#### 2.2.1 Lista De Eventos
 
 * Abono Anual
 * Adicional Noturno Administrativo
@@ -121,4 +121,4 @@ Matricula|Número|Sim| -
 Data Inicial|Data|Sim| - 
 Data Final|Data|Sim| -
 
-2.3 Folha De Ponto
+## 2.3 Folha De Ponto
