@@ -4,7 +4,7 @@
 
 - [[Documento de Visão]]
 - [[Especificação de Casos de Uso]]
-- [[Especificação Suplementar|Especificação-de-Suplementar]]
+- [[Especificação Suplementar]]
 - [[Glossário]]
 - [[Regras de Negócio]]
 - [[Plano de Iteração]]
