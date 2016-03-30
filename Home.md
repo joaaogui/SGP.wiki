@@ -10,6 +10,8 @@
 
 >> [Documento de Visão](Documento De Visão)
 
+>> [Casos de Uso](Casos de Uso)
+
 >> [Glossário](Glossário)
 
 >> [Requisitos e rastreabilidade](Requisitos e Rastreabilidade)
