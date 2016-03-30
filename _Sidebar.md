@@ -13,6 +13,5 @@
 ## Artefatos da Fase de Elaboração
 
 - [[Modelo de Domínio]]
-- [[Diagramas de Iteração]]
 - [[Contrato de Operações]]
 - [[Documento de Arquitetura]]
