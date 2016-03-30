@@ -32,7 +32,7 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 
 **Folha de Ponto** - Tabela impressa, onde os funcionários devem assinar nas linhas dos dias que estiveram presentes e informar o horário de entrada e de saída.
 
-**Funcionário** - É qualquer pessoa que trabalhe na escola.
+**Funcionário/Profissional** - É qualquer pessoa que trabalhe na escola.
 
                 -Ex: Professores, funcionários administrativos, diretor...
 
