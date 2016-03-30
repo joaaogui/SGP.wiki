@@ -31,4 +31,3 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 ![UserCase](http://i.imgur.com/rgrQVVA.jpg)
 
 ##3. Especificação dos Casos de Uso
-"Especificação UC11"
