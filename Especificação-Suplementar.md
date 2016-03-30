@@ -3,7 +3,7 @@
 ## Histórico da Revisão
 |Data|Versão|Descrição|Autor|
 |------|----|---------|-----|
-|||||
+|29/03/2016|1.0|Criação do Documento|Cristiano Costa|
 
 ## Introdução
 ### Finalidade
@@ -18,7 +18,6 @@ Modelo de Caso de Uso
 Os requisitos funcionais foram definidos a partir dos casos de usos, que estão especificados no modelo de casos de uso.
 
 ##Usabilidade
-
 ##Confiabilidade
 
 ##Desempenho
