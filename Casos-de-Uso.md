@@ -1,9 +1,9 @@
 Especificação de Caso de Uso
 
-##Histórico de Revisões
-
-|_.Versão|_.Data|_.Descrição|_.Autor|
-|1.0|29/03/2016|Criação do documento|Cristiano Costa|
+##Histórico da Revisão
+|Data|Versão|Descrição|Autor|
+|------|----|---------|-----|
+|29/03/2016|1.0|Criação do Documento|Cristiano Costa|
 
 ##1. Introdução
 
