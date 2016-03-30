@@ -8,6 +8,7 @@ Admissão|Data|Sim| 00/00/0000
 Endereço| Texto | Sim | -
 Bairro| Texto | Sim | -
 Cidade| Texto | Sim | -
+UF | Texto | Sim | AA
 CEP | Número | Sim |  00.000-000
 Telefone Fixo | Número | Sim | (00)00000000
 Telefone Celular | Número | Não | (00)00000000
@@ -18,4 +19,21 @@ RG|Número|Sim| -
 RG/Órgão|Texto|Sim| - 
 RG/UF | Texto | Sim | AA
 CPF|Número|Sim| 000.000.000-00
+
+##### Campos de cadastro de profissional (Dados Complementares)
+Campo| Formato| Obrigatório | Padrão
+-----------|----------------|-----------------|---------------------- 
+Nacionalidade|Texto|Sim| Brasileira/Bras. Nascido Exterior/Estrangeira
+Naturalidade|Texto|Sim| -
+UF | Texto | Sim | AA
+Cor/Raça|Texto|Sim|Branco/Pardo/Negro/Amarelo/Indigeno/Não Declarado
+PIS/PASEP|Texto|Não| -
+Emissão|Texto|Não| -
+Titulo Eleitoral|Numero|Não| -
+Zona/Seção|Numero|Não| -
+Estado Civil|Texto|Sim|Solteiro/Casado
+Nome Do Conjuge|Texto|Não| - 
+Nome Do Pai|Texto|Não| -
+Nome Da Mãe|Texto|Não| -
+
 
