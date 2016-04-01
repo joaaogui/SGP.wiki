@@ -20,6 +20,7 @@ Aqui se encontram todas as regras de negócio do sistema, serão divididas pelas
 
 ### 2.1 Profissionais
 
+Regra | Descrição
 ----|----
 RN01|Os profissionais cadastrados devem ter todos os dados obrigatórios contidos nas áreas de Dados Funcionais, Dados Complementares, Dados Acadêmicos e Atuação
 RN02|Depois de cadastrado a matricula não poderá ser alterada
