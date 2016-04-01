@@ -10,11 +10,12 @@ Levando em consideração os casos de uso, o documento vai agrupar as partes sig
 
 ### 1.3 Definições, Acrônimos, e Abreviações
 
-Checar Glossário.
+Checar [Glossário](Glossário).
 
 ### 1.4 Referências
 
-Especificação de Casos De Uso
+[Especificação de Casos De Uso](Especificação-de-Casos-de-Uso)
+[Requisitos e Rastreabilidade](Requisitos-e-Rastreabilidade)
 	
 ### 1.5	Visão Geral
 
