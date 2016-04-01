@@ -49,7 +49,7 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 **SISAP** - sigla para Sistema De Administração De Pessoas
 
 
-**Supervisor Administrativo** - É o usuário primário do sistema. Responsável por manter o controle dos Eventos dos funcinários da escola.
+**Técnico Administrativo** - É o usuário primário do sistema. Responsável por manter o controle dos Eventos dos funcinários da escola.
 
 
 **UniversalRH** - software autoral para controle de gestão de pessoal.
