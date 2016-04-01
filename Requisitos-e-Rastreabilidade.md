@@ -23,17 +23,17 @@ Os requisitos agrupados aqui seguem a seguinte ordem de rastreabilidade:
 * Casos De Uso: 
 
   * Cadastrar Funcionário
-  *Editar Funcionário
-  *Consultar Funcionário
-  *Desativar Funcionário
+  * Editar Funcionário
+  * Consultar Funcionário
+  * Desativar Funcionário
 
 ### 3.2 Evento
 
-Problema: Controle e eficiência na gestão de pessoal
-Necessidade: Organização e automatização do processo 
-Característica: O sistema deve possibilitar o gerenciamento de eventos.
-Casos De Uso: Lançar Evento
-              Cadastrar Evento
+* Problema: Controle e eficiência na gestão de pessoal
+* Necessidade: Organização e automatização do processo 
+* Característica: O sistema deve possibilitar o gerenciamento de eventos.
+* Casos De Uso: Lançar Evento
+*               Cadastrar Evento
 
 ### 3.3 Listagens
 
