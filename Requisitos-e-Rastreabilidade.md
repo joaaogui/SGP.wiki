@@ -20,10 +20,11 @@ Os requisitos agrupados aqui seguem a seguinte ordem de rastreabilidade:
 * Problema: Controle e eficiência na gestão de pessoal
 * Necessidade: Organização e automatização do processo 
 * Característica: O sistema deve possibilitar o gerenciamento de funcionários.
-* Casos De Uso: * Cadastrar Funcionário
-                * Editar Funcionário
-                * Consultar Funcionário
-                * Desativar Funcionário
+* Casos De Uso: 
+** Cadastrar Funcionário
+                ** Editar Funcionário
+                ** Consultar Funcionário
+                ** Desativar Funcionário
 
 ### 3.2 Evento
 
