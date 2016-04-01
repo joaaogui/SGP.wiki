@@ -104,7 +104,7 @@ Um funcionário deve estar cadastrado no banco de dados.
 
 ### 9. Regras de Negócio
 
-RN01 - Campos para cadastro de Funcionário
+**RN01** - Campos para cadastro de Funcionário
 
 ##### Campos de cadastro de profissional (Dados Funcionais)
 Campo| Formato| Obrigatório | Padrão
