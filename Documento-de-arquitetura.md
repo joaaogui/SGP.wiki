@@ -31,18 +31,18 @@ A arquitetura MVC é interessante pela reusabilidade de código, facilita o dese
 
 A seguir é detalhada a função de cada uma das camadas do MVC  
 
-Controller: O controller enviará comandos para a model, atualizando seu estado.
+**Controller:** O controller enviará comandos para a model, atualizando seu estado.
 
-Model: A model, armazena os dados e notifica quando existe uma mudança em seu estado
+**Model:** A model, armazena os dados e notifica quando existe uma mudança em seu estado
 
-Visão: Gera uma representação visual das instruções que recebe e informações que constam na model.
+**Visão:** Gera uma representação visual das instruções que recebe e informações que constam na model.
 
-DAO :  DAO é responsável por gravar e ler os dados diferente da  Model, a qual é  responsável por pedir para alguém que o faça.
+**DAO:**  DAO é responsável por gravar e ler os dados diferente da  Model, a qual é  responsável por pedir para alguém que o faça.
 
  
 #  3. Metas e Restrições de Arquitetura
 
-O sistema deve ser desenvolvido com a linguagem Java 
-O sistema deve utilizar o banco de dados MySQL.
+* O sistema deve ser desenvolvido com a linguagem Java 
+* O sistema deve utilizar o banco de dados MySQL.
 
 # 4. Visão de Casos de Uso
