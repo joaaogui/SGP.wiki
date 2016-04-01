@@ -55,15 +55,49 @@ Não se aplica.
 * Listagens
 * Folha De Ponto
 
- **4.2 ** O técnico administrativo escolhe a opção de cadastro
+**4.2** O técnico administrativo escolhe a opção de cadastro
 
-** 4.3** O sistema solicita o preenchimento dos campos para o cadastro de funcionário [RN01]
+**4.3** O sistema solicita o preenchimento dos campos para o cadastro de funcionário [RN01]
 
- **4.4** O técnico administrativo preenche os campos e solicita a confirmação de cadastro
+**4.4** O técnico administrativo preenche os campos e solicita a confirmação de cadastro
 
- **4.5** O sistema realiza a validação dos dados preenchidos. [RN01] [FE01] [FE02]
+**4.5** O sistema realiza a validação dos dados preenchidos. [RN01] [FE01] [FE02]
 
- **4.6** O sistema realiza o cadastro do funcionário.
+**4.6** O sistema realiza o cadastro do funcionário.
 
- **4.7** O caso de uso é encerrado.
+**4.7** O caso de uso é encerrado.
+
+### 5. Fluxo Alternativo
+
+Não se Aplica.
+
+### 6. Fluxo De Exceção
+
+**FE01** - Campos para cadastro de funcionário foram preenchidos incorretamente
+
+Este fluxo pode ser chamado nos passos:
+Passo 5 do Fluxo Básico
+
+1. O sistema encontra algum erro na validação dos dados.
+2. O sistema apresenta uma mensagem de erro. [ME01]
+3. O caso de uso retorna ao fluxo de origem.
+
+**FE02** - Campo obrigatório não preenchido
+
+Este fluxo pode ser chamado nos passos:
+Passo 5 do Fluxo Básico
+
+1. O sistema encontra algum campo obrigatório que não foi preenchido
+2. O sistema apresenta uma mensagem de erro. [ME02]
+3. O caso de uso retorna ao fluxo de origem.
+
+
+### 7. Pós-Condições
+
+Um funcionário deve estar cadastrado no banco de dados.
+
+### 8. Mensagens
+
+
+
 
