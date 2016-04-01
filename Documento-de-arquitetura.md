@@ -1,16 +1,16 @@
 # 1. Introdução
 
-	### 1.1 Finalidade
+### 1.1 Finalidade
 
-		Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
 
 ### 1.2 Escopo
 		
-	Levando em consideração os casos de uso, o documento vai agrupar as partes significativas referentes a arquitetura, como exemplo, a divisão entre camadas e pacotes.
+Levando em consideração os casos de uso, o documento vai agrupar as partes significativas referentes a arquitetura, como exemplo, a divisão entre camadas e pacotes.
 
 ### 1.3 Definições, Acrônimos, e Abreviações
 
-	Checar Glossário.
+Checar Glossário.
 
 ### 1.4 Referências
 
