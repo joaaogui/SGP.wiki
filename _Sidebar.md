@@ -8,6 +8,7 @@
 - [[Glossário]]
 - [[Regras de Negócio]]
 - [[Plano de Iteração]]
+- [[Requisitos e Rastreabilidade]]
 
 
 ## Artefatos da Fase de Elaboração
