@@ -16,8 +16,6 @@
 
 >> [Requisitos e rastreabilidade](Requisitos e Rastreabilidade)
 
->> [Plano de Desenvolvimento de Software]
-
 >> [Plano de Gerência de Configuração](Plano-de-Gerenciamento-da-Configuração)
 
 >> [Regras de negócio](Regras-de-negócio)
@@ -32,15 +30,6 @@
 
 >> [Contratos de Operações](Contrato-de-Operações)
 
->> [Memórias técnicas](Memórias-técnicas)
-
->> [Folha de estilos](Folha-de-estilos)
-
->**Releases**
-
->> [1ª Release](Release-1)
-
->> [2ª Release](Release-2)
 
 ### Equipe do projeto:
 
