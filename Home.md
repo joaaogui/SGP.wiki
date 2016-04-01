@@ -1,11 +1,30 @@
 # Desenho
 
+#SGP - Sistema De Gerenciamento De Pessoal
+
+- [Plano de Iteração](Plano de Iteração)
+
+## Artefatos da Fase de Concepção
+
+- [[Documento de Visão]]
+- [[Especificação de Casos de Uso]]
+- [[Especificação Suplementar]]
+- [[Glossário]]
+- [[Regras de Negócio]]
+- [[Plano de Iteração]]
+- [[Requisitos e Rastreabilidade]]
+- [Plano de Gerência de Configuração](Plano-de-Gerenciamento-da-Configuração)
+
+
+## Artefatos da Fase de Elaboração
+
+- [[Modelo de Domínio]]
+- [[Contrato de Operações]]
+- [[Documento de Arquitetura]]
 
 ##### Artefatos
 
 >> [Plano de Iteração](Plano de Iteração)
-
->> [Documento de Visão](Documento De Visão)
 
 >> [Especificação de Casos de Uso](Especificação de Casos de Uso)
 
@@ -19,9 +38,6 @@
 
 >> [Especificação Suplementar](Especificação-Suplementar)
 
->> [Documento de Arquitetura](Documento-de-arquitetura)
-
->> [Diagrama de Atores](Diagrama-de-Atores)
 
 >> [Diagramas de sequência de sistema](Diagramas-de-sequência-de-sistema)
 
