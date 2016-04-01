@@ -1,0 +1,48 @@
+# 1. Introdução
+
+	### 1.1 Finalidade
+
+		Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+
+### 1.2 Escopo
+		
+	Levando em consideração os casos de uso, o documento vai agrupar as partes significativas referentes a arquitetura, como exemplo, a divisão entre camadas e pacotes.
+
+### 1.3 Definições, Acrônimos, e Abreviações
+
+	Checar Glossário.
+
+### 1.4 Referências
+
+Especificação de Casos De Uso
+	
+### 1.5	Visão Geral
+
+O documento se organiza de acordo com a visão arquitetural que será aplicada ao projeto
+
+
+
+##  2. Representação da Arquitetura
+
+
+No SGP será utilizada uma arquitetura MVC (Model, View, Controller), sendo utilizado o padrão DAO para a persistência no banco de dados.
+
+A arquitetura MVC é interessante pela reusabilidade de código, facilita o desenvolvimento em paralelo, reduz o esforço na manutenção, pois as alterações efetuadas não afetam as outras camadas do sistema.
+
+A seguir é detalhada a função de cada uma das camadas do MVC  
+
+Controller: O controller enviará comandos para a model, atualizando seu estado.
+
+Model: A model, armazena os dados e notifica quando existe uma mudança em seu estado
+
+Visão: Gera uma representação visual das instruções que recebe e informações que constam na model.
+
+DAO :  DAO é responsável por gravar e ler os dados diferente da  Model, a qual é  responsável por pedir para alguém que o faça.
+
+ 
+#  3. Metas e Restrições de Arquitetura
+
+O sistema deve ser desenvolvido com a linguagem Java 
+O sistema deve utilizar o banco de dados MySQL.
+
+# 4. Visão de Casos de Uso
