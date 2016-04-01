@@ -156,5 +156,20 @@ Pós Graduação|Texto|Sim|Nenhum/Especialização/Mestrado/Doutorado
 ##### Campos de cadastro de profissional (Atuação)
 Campo| Formato| Obrigatório | Padrão
 -----------|----------------|-----------------|---------------------- 
-||||
+|Cargo|Texto|Sim|-
+|Disciplina De Concurso|Texto|Sim|-
+|Função|Texto|Sim|-
 
+##### Campos de cadastro de profissional (Carga Horária[Matutino])
+Campo| Formato| Obrigatório | Padrão
+-----------|----------------|-----------------|---------------------- 
+|Entrada|Time|Sim|-
+|Saida|Time|Sim|-
+|COPI Externa|Texto|Sim|-
+
+##### Campos de cadastro de profissional (Carga Horária[Vespertino])
+Campo| Formato| Obrigatório | Padrão
+-----------|----------------|-----------------|---------------------- 
+|Entrada|Time|Sim|-
+|Saida|Time|Sim|-
+|COPI Externa|Texto|Sim|-
