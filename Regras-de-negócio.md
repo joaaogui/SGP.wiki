@@ -76,10 +76,27 @@ Pós Graduação|Texto|Sim|Nenhum/Especialização/Mestrado/Doutorado
 ##### Campos de cadastro de profissional (Atuação)
 Campo| Formato| Obrigatório | Padrão
 -----------|----------------|-----------------|---------------------- 
-||||
+|Cargo|Texto|Sim|-
+|Disciplina De Concurso|Texto|Sim|-
+|Função|Texto|Sim|-
+
+##### Campos de cadastro de profissional (Carga Horária[Matutino])
+Campo| Formato| Obrigatório | Padrão
+-----------|----------------|-----------------|---------------------- 
+|Entrada|Time|Sim|-
+|Saida|Time|Sim|-
+|COPI Externa|Texto|Sim|-
+
+##### Campos de cadastro de profissional (Carga Horária[Vespertino])
+Campo| Formato| Obrigatório | Padrão
+-----------|----------------|-----------------|---------------------- 
+|Entrada|Time|Sim|-
+|Saida|Time|Sim|-
+|COPI Externa|Texto|Sim|-
 
 ### 2.2 Eventos
 
+Regra | Descrição
 RN03|No caso de o evento ser **Abono Anual**, só podem ser lançados 5 por ano para cada profissional
 RN04|Em caso de o evento ser **Atestado Médico**, ele só pode ter duração de no máximo 3 dias e só poderá ser lançado 1 vez a cada bimestre
 RN05|Devem estar disponíveis para lançamento todos os eventos presentes abaixo no tópico **Lista De Eventos** 
