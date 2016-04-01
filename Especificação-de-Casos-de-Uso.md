@@ -31,3 +31,39 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 ![UserCase](http://i.imgur.com/rgrQVVA.jpg)
 
 ##3. Especificação dos Casos de Uso
+
+## UC001 - Cadastrar Funcionário
+
+### 1. Descrição
+
+Esse caso de uso permite que o técnico administrativo cadastre um funcionário no sistema.
+
+### 2. Atores
+
+Técnico Administrativo
+
+### 3. Pré-Condições
+
+Não se aplica.
+
+### 4. Fluxo Básico(FB)
+
+#### 4.1. A página inicial do sistema apresenta as seguintes opções:
+
+* Cadastro
+* Lançamento
+* Listagens
+* Folha De Ponto
+
+#### 4.2 O técnico administrativo escolhe a opção de cadastro
+
+#### 4.3 O sistema solicita o preenchimento dos campos para o cadastro de funcionário [RN01]
+
+#### 4.4 O técnico administrativo preenche os campos e solicita a confirmação de cadastro
+
+#### 4.5 O sistema realiza a validação dos dados preenchidos. [RN01] [FE01] [FE02]
+
+#### 4.6 O sistema realiza o cadastro do funcionário.
+
+#### 4.7 O caso de uso é encerrado.
+
