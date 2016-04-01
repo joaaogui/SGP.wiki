@@ -55,15 +55,15 @@ Não se aplica.
 * Listagens
 * Folha De Ponto
 
-#### 4.2 O técnico administrativo escolhe a opção de cadastro
+ **4.2 ** O técnico administrativo escolhe a opção de cadastro
 
-#### 4.3 O sistema solicita o preenchimento dos campos para o cadastro de funcionário [RN01]
+** 4.3** O sistema solicita o preenchimento dos campos para o cadastro de funcionário [RN01]
 
-#### 4.4 O técnico administrativo preenche os campos e solicita a confirmação de cadastro
+ **4.4** O técnico administrativo preenche os campos e solicita a confirmação de cadastro
 
-#### 4.5 O sistema realiza a validação dos dados preenchidos. [RN01] [FE01] [FE02]
+ **4.5** O sistema realiza a validação dos dados preenchidos. [RN01] [FE01] [FE02]
 
-#### 4.6 O sistema realiza o cadastro do funcionário.
+ **4.6** O sistema realiza o cadastro do funcionário.
 
-#### 4.7 O caso de uso é encerrado.
+ **4.7** O caso de uso é encerrado.
 
