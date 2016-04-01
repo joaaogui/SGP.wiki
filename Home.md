@@ -14,6 +14,7 @@
 - [[Plano de Iteração]]
 - [[Requisitos e Rastreabilidade]]
 - [Plano de Gerência de Configuração](Plano-de-Gerenciamento-da-Configuração)
+- [[Plano De Desenvolvimento De Software]]
 
 
 ## Artefatos da Fase de Elaboração
@@ -21,28 +22,8 @@
 - [[Modelo de Domínio]]
 - [[Contrato de Operações]]
 - [[Documento de Arquitetura]]
-
-##### Artefatos
-
->> [Plano de Iteração](Plano de Iteração)
-
->> [Especificação de Casos de Uso](Especificação de Casos de Uso)
-
->> [Glossário](Glossário)
-
->> [Requisitos e rastreabilidade](Requisitos e Rastreabilidade)
-
->> [Plano de Gerência de Configuração](Plano-de-Gerenciamento-da-Configuração)
-
->> [Regras de negócio](Regras-de-negócio)
-
->> [Especificação Suplementar](Especificação-Suplementar)
-
-
->> [Diagramas de sequência de sistema](Diagramas-de-sequência-de-sistema)
-
->> [Contratos de Operações](Contrato-de-Operações)
-
+- [Diagrama de sequência](Diagrama-de-sequência)
+- [Contratos de Operação](Contrato-de-Operação)
 
 ### Equipe do projeto:
 
