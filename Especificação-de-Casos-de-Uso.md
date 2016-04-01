@@ -48,7 +48,7 @@ Não se aplica.
 
 ### 4. Fluxo Básico(FB)
 
-#### 4.1. A página inicial do sistema apresenta as seguintes opções:
+ **4.1.** A página inicial do sistema apresenta as seguintes opções:
 
 * Cadastro
 * Lançamento
