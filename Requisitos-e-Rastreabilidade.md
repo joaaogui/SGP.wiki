@@ -32,19 +32,22 @@ Os requisitos agrupados aqui seguem a seguinte ordem de rastreabilidade:
 * Problema: Controle e eficiência na gestão de pessoal
 * Necessidade: Organização e automatização do processo 
 * Característica: O sistema deve possibilitar o gerenciamento de eventos.
-* Casos De Uso: Lançar Evento
+* Casos De Uso: 
+* Lançar Evento
 *               Cadastrar Evento
 
 ### 3.3 Listagens
 
-Problema: Controle e eficiência na gestão de pessoal
-Necessidade: Organização e automatização do processo 
-Característica: O sistema deve possibilitar a visualização de listas pré-definidas
-Casos De Uso: Gerar Listagens
+* Problema: Controle e eficiência na gestão de pessoal
+* Necessidade: Organização e automatização do processo 
+* Característica: O sistema deve possibilitar a visualização de listas pré-definidas
+* Casos De Uso: 
+ * Gerar Listagens
 
 ### 3.4 Listagens
 
-Problema: Controle e eficiência na gestão de pessoal
-Necessidade: Organização e automatização do processo 
-Característica: O sistema deve possibilitar a geração de uma folha ponto atualizada.
-Casos De Uso: Gerar Folha De ponto
+* Problema: Controle e eficiência na gestão de pessoal
+* Necessidade: Organização e automatização do processo 
+* Característica: O sistema deve possibilitar a geração de uma folha ponto atualizada.
+* Casos De Uso: 
+*   *Gerar Folha De ponto
