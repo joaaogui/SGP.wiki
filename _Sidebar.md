@@ -14,5 +14,5 @@
 ## Artefatos da Fase de Elaboração
 
 - [[Modelo de Domínio]]
-- [[Contrato de Operações]]
+- [[Contratos de Operações]]
 - [[Documento de Arquitetura]]
