@@ -28,6 +28,4 @@
 |**Exceções**|Mensagem de erro caso não seja possível o cadastro em dia específico; Caso seja abono respeitar [\[RN03\]](Regras-de-negócio); Respeitar [\[RN04\]](Regras-de-negócio), [\[RN05\]](Regras-de-negócio)|
 |**Saída**|Evento registrado e atribuído à determinado funcionário|
 |**Pré-condições**|Funcionário ter cadastro no sistema; Regras de negócio respeitadas|
-|**Pós-condições**| *Evento registrado;
-                    *Evento atribuído ao funcionário;
-                    *Evento impresso na Folha de Ponto;|
+|**Pós-condições**| Evento registrado; Evento atribuído ao funcionário; Evento impresso na Folha de Ponto;|
