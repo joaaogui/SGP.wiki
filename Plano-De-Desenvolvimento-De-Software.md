@@ -22,62 +22,97 @@ Consultar [Glossário](Glossário).
 
 [[Documento de Visão]]
 
-##### 1.5               Visão Geral
-
 
 #### 2.                  Visão Geral do Projeto
 ##### 2.1               Finalidade, Escopo e Objetivos do Projeto
 
+O projeto como finalidade possibilitar a automatização e consequentemente a melhora na eficiência do controle de pessoal de um centro de ensino
+
 
 ##### 2.2               Suposições e Restrições
 
+* Restrição de Prazo: O projeto, por se encontrar num contexto da matéria de Desenho, fica limitado por prazos.
 
 ##### 2.3               Produtos Liberados do Projeto
 
+Na primeira iteração serão entregues os seguintes documentos:
+
+**Artefatos da Fase de Concepção**
+
+Documento de Visão
+Especificação de Casos de Uso
+Especificação Suplementar
+Glossário
+Regras de Negócio
+Plano de Iteração
+Requisitos e Rastreabilidade
+Plano de Gerência de Configuração
+Plano De Desenvolvimento De Software
+
+**Artefatos da Fase de Elaboração**
+
+Modelo de Domínio
+Contrato de Operações
+Documento de Arquitetura
+Diagrama de sequência
+Contratos de Operação
 
 ##### 2.4               Evolução do Plano de Desenvolvimento de Software
 
+Este documento será atualizado ao final de cada iteração.
+
 
 #### 3.                  Organização do Projeto
-##### 3.1               Estrutura Organizacional
 
-##### 3.2               Papéis e Responsabilidades
+##### 3.1               Papéis e Responsabilidades
 
-Pessoa|Papéis no AUP
+Pessoa|Papéis
 ------------ | -------------|
-João Guilherme|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
-Milene Serrano|Interessada
+João Guilherme| Gerente, Arquiteto, Desenvolvedor e Testador
+Alex Alves|Gerente, Arquiteto, Desenvolvedor e Testador
+Cristiano Costa|Gerente, Arquiteto, Desenvolvedor e Testador
+Milene Serrano|StakeHolder
 
 #### 4.                  Processo de Gerenciamento
+
 Nessa seção estão descritos alguns tópicos em relação ao projeto, como estimativas do projeto, plano de fases, releases, marcos e iterações e também os recursos utilizados.	
+
 ##### 4.1               Estimativas do Projeto
 Prazo|- dias
 -------|---------------|----
-Data inicial:| -
-Data final:| -
+Data inicial:| 07/03
+Data final:| 27/06
 
 #### 4.2               Plano do Projeto
 
+O projeto está dividido nas fases de  Concepção, Elaboração, Construção e Transição.
 
 ##### 4.2.1          Plano de Fase
 
 Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 -------|---------------|------------------------------------------------------------------------------------------|---------|----------
-1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| - | -
+1|UC001|Entregar todos os artefatos da fase de concepção e alguns da elaboração.| 07/03 | 04/04
 
 
 ##### 4.2.2     Releases     
 
 Release|Características|Data
 -------|---------------|----
+1|Cadastrar Usuário|04/04
 
 
 
 ##### 4.2.4          Programação do Projeto
-Marcos de verificação do projeto por parte da interessada Milene Serrano:
+
+As seguintes datas definem as entregas definidas pela professora:
 		
-Descrição|Data
+Entrega|Data
 ---------|-----
+1º|04/04
+2º|06/05
+3º|30/05
+4º|24/06
+
 
 	
 ##### 4.2.5          Recursos do Projeto
@@ -87,28 +122,14 @@ Descrição|Data
 *  Alex Alves
 *  Cristiano Costa
 
-Os recursos físicos serão os computadores pessoais  de cada membro da equipe.
+Os recursos físicos serão os computadores pessoais de cada membro da equipe.
 
 ##### 4.3               Controle e Monitoramento do Projeto
 Nessa seção estão descritos os aspectos a serem monitorados e controlados no projeto.
 
-**Gerenciamento de Requisitos:**
-
-
-
-**Controle de Programação:** 
-
-
-**Controle de Qualidade:**
-
-
-
-**Gerenciamento de Riscos:**
-
-
 **Gerenciamento de Configuração:**
 
-
+A Gerência de configuração do projeto pode ser vista no [[Plano de Gerenciamento da Configuração]].
 
 **Ambiente:**
 
