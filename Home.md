@@ -1,4 +1,4 @@
-!(http://i.imgur.com/ztSDWFM.png)
+![logo](http://i.imgur.com/ztSDWFM.png)
 
 #SGP - Sistema De Gerenciamento De Pessoal
 
