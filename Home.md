@@ -18,7 +18,6 @@
 ## Artefatos da Fase de Elaboração
 
 - [[Modelo de Domínio]]
-- [[Contrato de Operações]]
 - [[Documento de Arquitetura]]
 - [Diagrama de sequência](Diagrama-de-sequência)
 - [Contratos de Operação](Contrato-de-Operação)
