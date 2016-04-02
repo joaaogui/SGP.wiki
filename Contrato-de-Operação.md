@@ -4,14 +4,14 @@
 
 #Contratos de Operação
 
-## Contrato de Operação: cadastrarFuncinário
+## Contrato de Operação: cadastrarFuncionário
 
 |Nome|cadastrarFuncionario|
 |----|------|
 |**Responsabilidades**|Dispor das informações necessárias para ser realizado o cadastro dos funcionários do CE.|
 |**Tipo**|Sistema|
 |**Referências**|UC01|
-|**Anotações**||
+|**Anotações**|Realizado pelo Técnico Administrativo|
 |**Exceções**|Mensagem de erro caso falte informações em algum campo obrigatório ou não validado em algum campo|
 |**Saída**|Cadastro do funcionário realizado com sucesso|
 |**Pré-condições**|Técnico administrativo solicitar cadastro no sistema|
