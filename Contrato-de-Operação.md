@@ -6,7 +6,7 @@
 
 ## Contrato de Operação: cadastrarFuncionário
 
-|Nome|cadastrarFuncionario|
+|Nome|cadastrarFuncionario()|
 |----|------|
 |**Responsabilidades**|Dispor das informações necessárias para ser realizado o cadastro dos funcionários do CE.|
 |**Tipo**|Sistema|
