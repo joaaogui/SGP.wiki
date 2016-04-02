@@ -14,4 +14,4 @@ O técnico administrativo é responsável por manter os funcionários, registrar
 
 ## 2. Diagrama de Modelo de Dominio
 
-!http://i.imgur.com/VaxVvtf.jpg!
+![Modelo de Domínio (V1)](http://i.imgur.com/VaxVvtf.jpg)
