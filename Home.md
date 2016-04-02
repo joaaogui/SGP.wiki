@@ -1,7 +1,5 @@
 ![logo](http://i.imgur.com/ztSDWFM.png)
 
-#SGP - Sistema De Gerenciamento De Pessoal
-
 - [Plano de Iteração](Plano de Iteração)
 
 ## Artefatos da Fase de Concepção
