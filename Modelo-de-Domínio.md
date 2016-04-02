@@ -2,8 +2,9 @@
 
 ## Histórico de Revisões
 
-|_.Versão|_.Data|_.Descrição|_.Autor|
-|1.0|02/04/2016|Criação do modelo|Cristiano Costa|
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+02/04/2016|1.0|Criação do modelo|Cristiano Costa
 
 ## 1. Descrição
 
