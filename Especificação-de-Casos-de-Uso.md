@@ -4,6 +4,7 @@ Casos De Uso
 |Data|Versão|Descrição|Autor|
 |------|----|---------|-----|
 |29/03/2016|1.0|Criação do Documento|Cristiano Costa|
+|3/04/2016|1.1|Corrigindo erros e atualizando documento|João Guilherme|
 
 ##1. Introdução
 
