@@ -21,6 +21,7 @@
 - [[Documento de Arquitetura]]
 - [Diagrama de sequência](Diagrama-de-sequência)
 - [Contratos de Operação](Contrato-de-Operação)
+- [[Diagrama De Classes]]
 
 ### Equipe do projeto:
 
