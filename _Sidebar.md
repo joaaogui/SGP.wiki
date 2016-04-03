@@ -9,7 +9,7 @@
 - [[Regras de Negócio]]
 - [[Plano de Iteração]]
 - [[Requisitos e Rastreabilidade]]
-- [[Plano de Gerência de Configuração]]
+- [[Plano de Gerenciamento de Configuração]]
 - [[Plano De Desenvolvimento De Software]]
 
 
