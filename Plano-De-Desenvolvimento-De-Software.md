@@ -134,7 +134,7 @@ Nessa seção estão descritos os aspectos a serem monitorados e controlados no 
 
 **Gerenciamento de Configuração:**
 
-A Gerência de configuração do projeto pode ser vista no [[Plano de Gerenciamento da Configuração]].
+A Gerência de configuração do projeto pode ser vista no [[Plano de Gerenciamento de Configuração]].
 
 **Ambiente:**
 
