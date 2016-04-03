@@ -1,3 +1,8 @@
+## Histórico de Revisões
+
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+02/04/2016|1.0|Criação do documento|João Guilherme
 
 #### 1.                  Introdução
 
@@ -39,23 +44,23 @@ Na primeira iteração serão entregues os seguintes documentos:
 
 **Artefatos da Fase de Concepção**
 
-Documento de Visão
-Especificação de Casos de Uso
-Especificação Suplementar
-Glossário
-Regras de Negócio
-Plano de Iteração
-Requisitos e Rastreabilidade
-Plano de Gerência de Configuração
-Plano De Desenvolvimento De Software
+* Documento de Visão
+* Especificação de Casos de Uso
+* Especificação Suplementar
+* Glossário
+* Regras de Negócio
+* Plano de Iteração
+* Requisitos e Rastreabilidade
+* Plano de Gerência de Configuração
+* Plano De Desenvolvimento De Software
 
 **Artefatos da Fase de Elaboração**
 
-Modelo de Domínio
-Contrato de Operações
-Documento de Arquitetura
-Diagrama de sequência
-Contratos de Operação
+* Modelo de Domínio
+* Contrato de Operações
+* Documento de Arquitetura
+* Diagrama de sequência
+* Diagrama De Classes
 
 ##### 2.4               Evolução do Plano de Desenvolvimento de Software
 
