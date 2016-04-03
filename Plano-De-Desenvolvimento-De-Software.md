@@ -83,7 +83,7 @@ Milene Serrano|StakeHolder
 Nessa seção estão descritos alguns tópicos em relação ao projeto, como estimativas do projeto, plano de fases, releases, marcos e iterações e também os recursos utilizados.	
 
 ##### 4.1               Estimativas do Projeto
-Prazo|- dias
+Prazo|Data
 -------|---------------|----
 Data inicial:| 07/03
 Data final:| 27/06
@@ -103,7 +103,7 @@ Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 
 Release|Características|Data
 -------|---------------|----
-1|Cadastrar Usuário|04/04
+1|Iniciar UC01- cadastrar Usuário|04/04
 
 
 
@@ -129,7 +129,7 @@ Entrega|Data
 
 Os recursos físicos serão os computadores pessoais de cada membro da equipe.
 
-##### 4.3               Controle e Monitoramento do Projeto
+##### 4.3 Gerenciamento de configuração e ambiente
 Nessa seção estão descritos os aspectos a serem monitorados e controlados no projeto.
 
 **Gerenciamento de Configuração:**
