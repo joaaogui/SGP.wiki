@@ -1,4 +1,4 @@
-Especificação de Caso de Uso
+Casos De Uso
 
 ##Histórico da Revisão
 |Data|Versão|Descrição|Autor|
@@ -29,7 +29,7 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 
 ##2. Diagrama de Caso de Uso
 
-![UserCase](http://i.imgur.com/JQwyFu4.jpg)
+![Diagrama De Caso De Uso](http://i.imgur.com/JQwyFu4.jpg)
 
 ##3. Especificação dos Casos de Uso
 
