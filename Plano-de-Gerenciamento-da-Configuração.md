@@ -1,3 +1,9 @@
+## Histórico de Revisões
+
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+03/04/2016|1.0|Criação do documento|João Guilherme
+
 ## 1. Introdução
 
 Esse documento agrega os pontos importantes na politica de configuração do SGP, mostrando como o Git será utilizado.
