@@ -20,7 +20,7 @@ Checar [Glossário](Glossário).
 
 ### 1.4 Referências
 
-[Especificação de Casos De Uso](Especificação-de-Casos-de-Uso)
+[[Casos De Uso]]
 
 [Requisitos e Rastreabilidade](Requisitos-e-Rastreabilidade)
 	
