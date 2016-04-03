@@ -141,3 +141,9 @@ Data Inicial|Data|Sim| -
 Data Final|Data|Sim| -
 
 ### 2.3 Folha De Ponto
+
+
+Regra | Descrição
+----|----
+RN06|A folha de ponto deve ter restrições de assinatura aos sábados e domingos.
+RN07|Caso ocorra paralisação, o evento lançado será "Falta por paralisação", e quando houver a reposição deve estar presente um aviso indicando a qual data essa reposição é referente.
