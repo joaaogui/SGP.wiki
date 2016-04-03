@@ -1,3 +1,11 @@
+
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+29/03/2016|1.0|Criação do documento|João Guilherme
+30/03/2016|1.1|Adicionando Regras De Evento|João Guilherme
+31/03/2016|1.2|Corrigindo campos de cadastro de profissional|João Guilherme
+03/04/2016|1.3|Adicionando Regras para folha de ponto|João Guilherme
+
 ## 1. Introdução
 
 Este documento define as Regras de Negócios aplicáveis ao negócio.Regras referentes ao Sistema De Gerenciamento De Pessoal (SGP).
