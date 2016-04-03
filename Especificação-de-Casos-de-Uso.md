@@ -30,7 +30,7 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 
 ##2. Diagrama de Caso de Uso
 
-![Diagrama De Caso De Uso](http://i.imgur.com/JQwyFu4.jpg)
+![Diagrama De Caso De Uso](http://i.imgur.com/neANBUb.png)
 
 ##3. Especificação dos Casos de Uso
 
