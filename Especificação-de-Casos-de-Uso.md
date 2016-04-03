@@ -24,6 +24,7 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 |UC04|Excluir Funcionário|
 |UC05|Desativar Funcionário|
 |UC06|Lançar Evento|
+|UC07|Cadastrar Novo Evento|
 |UC08|Gerar Listagens|
 |UC09|Gerar Folha De Ponto|
 |UC10|Gerar PDF|
