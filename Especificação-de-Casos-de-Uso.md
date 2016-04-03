@@ -18,17 +18,18 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 |Id|Nome|
 |------|----|
 |UC01|Cadastrar Funcionário|
-|UC02|Cadastrar Evento|
-|UC03|Editar Funcionário|
-|UC04|Desativar Funcionário|
-|UC05|Excluir Funcionário|
-|UC06|Validar|
-|UC07|Listar Funcionários|
-|UC08|Imprimir Folha de Ponto|
+|UC02|Editar Funcionario|
+|UC03|Consultar Funcionario|
+|UC04|Excluir Funcionário|
+|UC05|Desativar Funcionário|
+|UC06|Lançar Evento|
+|UC08|Gerar Listagens|
+|UC09|Gerar Folha De Ponto|
+|UC10|Gerar PDF|
 
 ##2. Diagrama de Caso de Uso
 
-![UserCase](http://i.imgur.com/rgrQVVA.jpg)
+![UserCase](http://i.imgur.com/JQwyFu4.jpg)
 
 ##3. Especificação dos Casos de Uso
 
