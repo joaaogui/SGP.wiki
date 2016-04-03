@@ -1,3 +1,9 @@
+## Histórico de Revisões
+
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+29/03/2016|1.0|Criação do documento|João Guilherme
+
 ## 1. Introdução
 
 ### 1.1 Finalidade
