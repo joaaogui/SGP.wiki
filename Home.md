@@ -5,7 +5,7 @@
 ## Artefatos da Fase de Concepção
 
 - [[Documento de Visão]]
-- [[Especificação de Casos de Uso]]
+- [[Casos de Uso]]
 - [[Especificação Suplementar]]
 - [[Glossário]]
 - [[Regras de Negócio]]
