@@ -9,10 +9,14 @@
 - [[Regras de Negócio]]
 - [[Plano de Iteração]]
 - [[Requisitos e Rastreabilidade]]
+- [[Plano de Gerência de Configuração]]
+- [[Plano De Desenvolvimento De Software]]
 
 
 ## Artefatos da Fase de Elaboração
 
 - [[Modelo de Domínio]]
-- [Contratos de Operação](Contrato-de-Operação)
 - [[Documento de Arquitetura]]
+- [Diagrama de sequência](Diagrama-de-sequência)
+- [Contratos de Operação](Contrato-de-Operação)
+- [[Diagrama De Classes]]
