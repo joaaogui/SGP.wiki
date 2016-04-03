@@ -37,4 +37,4 @@ Os commits serão dados em inglês.
 
 ## 5. Criação de Branchs
 
-As branchs serão criadas em camelCase e tmabém serã ocriadas em inglês
+As branchs serão criadas em camelCase e tmabém serão criadas em inglês
