@@ -33,4 +33,8 @@ O projeto do SGP terá as branches organizadas da seguinte forma, seguindo a hie
 
 ## 4. Commits
 
+Os commits serão dados em inglês.
+
 ## 5. Criação de Branchs
+
+As branchs serão criadas em camelCase e tmabém serã ocriadas em inglês
