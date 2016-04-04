@@ -28,18 +28,12 @@ A interface deve ser amigável e de fácil aprendizado para o usuário primário
 A linguagem utilizada pelo sistema, deve levar em consideração o ambiente em que será utilizado (Ambiente educacional e administrativo)
 O sistema deve dar feedback ao usuário (mantê-lo sempre informado do que está acontecendo), mostrando mensagens de confirmação ou de erro quando necessário.
 
-##Confiabilidade
-
-##Desempenho
-
 ##Suportabilidade
 O código deverá ser escrito seguindo os padrões que serão definidos no arquivo de Padrões de Código
 
-##Interfaces
 
 ##Requisitos de Licenciamento
 O sistema deve ser desenvolvido sob licença Creative Commons BY-NC-SA (Atribuição - Não Comercial - Compartilha Igual). Essa licença permite que outros utilizem, adaptem e distribuam o trabalho para fins não comerciais, dando o devido crédito ao autor e que os trabalhos derivados desse estejam sob os mesmos termos legais.
 
-###Internacionalização
         
 ##Padrões Aplicáveis
