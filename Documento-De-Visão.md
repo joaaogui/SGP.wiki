@@ -73,6 +73,7 @@ As funções podem ser executadas por uma pessoa por vez. hoje, as funções sã
 
 Departamento Administrativo
 
+-|-
 -----|------|
 **Descrição**|Departamento que utilizará o sistema, cadastrando, incluindo eventos e gerando folha de ponto
 **Tipo**|Membros da equipe de desenvolvimento
