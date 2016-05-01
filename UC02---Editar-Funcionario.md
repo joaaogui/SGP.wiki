@@ -38,9 +38,9 @@ FE01 - Campos para cadastro de funcionário foram preenchidos incorretamente
 
 Este fluxo pode ser chamado nos passos: Passo 4 do Fluxo Básico
 
-O sistema encontra algum erro na validação dos dados.
-O sistema apresenta uma mensagem de erro. [ME01]
-O caso de uso retorna ao fluxo de origem.
+ 1. O sistema encontra algum erro na validação dos dados.
+ 2. O sistema apresenta uma mensagem de erro. [ME01]
+ 3. O caso de uso retorna ao fluxo de origem.
 
 ### 7. Pós-Condições
 
