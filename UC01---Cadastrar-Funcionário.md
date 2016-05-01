@@ -17,6 +17,7 @@ Não se aplica.
  **4.1.** A página inicial do sistema apresenta as seguintes opções:
 
 * Cadastro
+* Localizar Servidor
 * Lançamento
 * Listagens
 * Folha De Ponto
