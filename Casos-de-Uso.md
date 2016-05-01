@@ -35,4 +35,13 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 
 ##3. Especificação dos Casos de Uso
 
-- [[UC001 - Cadastrar Funcionário]]
+- [[UC01 - Cadastrar Funcionário]]
+- [[UC02 - Editar Funcionario]]
+- [[UC03 - Consultar Funcionario]]
+- [[UC04 - Excluir Funcionário]]
+- [[UC05 - Desativar Funcionário]]
+- [[UC06 - Lançar Evento]]
+- [[UC07 - Cadastrar Novo Evento]]
+- [[UC08 - Gerar Listagens]]
+- [[UC09 - Gerar Folha De Ponto]]
+- [[UC10 - Gerar PDF]]
