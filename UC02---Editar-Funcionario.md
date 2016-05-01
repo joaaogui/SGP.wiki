@@ -48,7 +48,7 @@ Um funcionário pode ou não ter seus dados alterados no banco de dados.
 
 ### 8. Mensagens
 
-8.1 ME01 - “Campos preenchidos incorretamente”
+**8.1** ME01 - “Campos preenchidos incorretamente”
 
 ### 9. Regras de Negócio
 
