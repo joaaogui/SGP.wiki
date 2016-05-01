@@ -17,10 +17,15 @@ Técnico Administrativo
 ### 4. Fluxo Básico(FB)
 
  **4.1** O Técnico Administrativo seleciona a opção de editar cadastro encontrada no canto inferior direito da Tela, checar [[Prototipos]]. 
- **4.2** O sistema solicita o preenchimento dos campos que necessitam edição. 
+
+ **4.2** O sistema solicita o preenchimento dos campos que necessitam edição.
+ 
  **4.3** O Técnico Administrativo preenche os campos e solicita a confirmação das edições
+
  **4.4** O sistema realiza a validação dos dados preenchidos. [RN01] [FE01] 
+
  **4.5** O sistema realiza a edição dos dados do funcionário.
+
  **4.6** O caso de uso é encerrado
 
 ### 5. Fluxo Alternativo
