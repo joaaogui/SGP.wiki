@@ -16,7 +16,7 @@ Técnico Administrativo
 
 ### 4. Fluxo Básico(FB)
 
- **4.1** O Técnico Administrativo seleciona a opção de *Mover para o passivo* encontrada no canto inferior direito da Tela, checar [[Prototipos]].
+ **4.1** O Técnico Administrativo seleciona a opção de *Mover para o passivo* encontrada no canto inferior direito da Tela, checar [[Protótipos]].
 
  **4.2** O sistema realiza a validação da ação performada. 
 
