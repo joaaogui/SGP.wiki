@@ -54,6 +54,8 @@ No restante do documento serão indicados os termos relevantes para o entendimen
 
 **UniversalRH** - software autoral para controle de gestão de pessoal.
 
+**Mover para passivo** - Essa ação denota a desativação de um funcionário, transformando-o de ativo para passivo.
+
 
 
 
