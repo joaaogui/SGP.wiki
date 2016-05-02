@@ -17,9 +17,13 @@ Técnico Administrativo
 ### 4. Fluxo Básico(FB)
 
  **4.1** O Técnico Administrativo seleciona a opção de *Excluir Funcionário* encontrada no canto inferior direito da Tela, checar [[Prototipos]].
+
  **4.2** O sistema realiza a validação da ação performada. [RN01] [FE01]
+
  **4.3** O sistema apresenta a mensagem confirmando a ação. [ME01]
+
  **4.4** O sistema exclui o funcionário.
+
  **4.5** O caso de uso é terminado.
 
 ### 5. Fluxo Alternativo
