@@ -12,6 +12,10 @@ Um modelo de domínio é a representação visual de classes conceituais ou obje
 
 O técnico administrativo é responsável por manter os funcionários, registrar os eventos para um determinado funcionário e pela impressão da folha de ponto dos mesmos.
 
-## 2. Diagrama de Modelo de Dominio
+## 2. Diagrama de Modelo de Domínio
+
+### 1ª Iteração
 
 ![Modelo de Domínio (V1)](http://i.imgur.com/VaxVvtf.jpg)
+
+### 2ª Iteração
