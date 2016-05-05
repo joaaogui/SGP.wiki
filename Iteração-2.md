@@ -1,3 +1,3 @@
 ## Artefatos Entregues
 
-[[UC02 Editar Funcionario]]
+[[UC02-Editar Funcionario]]
