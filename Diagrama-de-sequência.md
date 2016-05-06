@@ -7,11 +7,12 @@ Data|Versão|Descrição|Autor
 
 # Iteração 2
 
- ## Lançar Evento
+## Lançar Evento
+
 ![](http://i.imgur.com/kR3fnTV.png)
 
- 
- ## Gerar Folha de Ponto
+## Gerar Folha de Ponto
+
 ![](http://i.imgur.com/gymvWYf.png)
 
 
