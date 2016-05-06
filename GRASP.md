@@ -2,7 +2,8 @@
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|05/05/2016|1.0| Definição dos Padrões GRASP |Cristiano Costa|
+|04/05/2016|1.0| Definição dos Padrões GRASP |Cristiano Costa|
+|05/05/2016|1.0| Adicionando Digrama de Sequencia - Criador |Cristiano Costa|
 
 ### Diagrama de Classes
 
@@ -19,6 +20,8 @@ Devido à quantidade de itens necessários para o cadastro do funcionário, se f
 Responsabilidade delegada à classe FolhaDePonto para a criação de instâncias referentes à listagem de empregados e geração de PDF a partir da qual. Para isso se fez uso do padrão **criador**.
 
 ![creator](http://i.imgur.com/Zb2i5UP.jpg)
+
+![creator_ds](http://i.imgur.com/C0W6sym.jpg)
 
 ### Especialista (Expert)
 
