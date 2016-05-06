@@ -64,3 +64,9 @@ A **Controller** contém as classes que  pode se comunicar com todas as classes 
 A **Model**tem as classes correspondentes ao domínio , e obtém as regras de negócio . Se comunica com a  camada **Controller** 
 
 A **DAO** contém as classes de comunicação com o banco de dados.
+
+# 5. Diagrama De Classes 
+
+## 5.1 Geral
+
+![ClassDiagram](http://i.imgur.com/4bys77G.jpg)
