@@ -28,6 +28,6 @@ A classe que descreve o evento é responsável para o cálculo de dias de abono 
 
 ### Polimorfismo (Polymorphism)
 
-Devido ao fato de ter diferentes eventos com comportamentos semelhantes, foi interessante uma modelagem ao qual é possível aplica o conceito, padrão de polimorfismo.
+Devido ao fato de ter diferentes eventos com comportamentos semelhantes, foi interessante uma modelagem ao qual é possível aplica o conceito, padrão de **polimorfismo**.
 
 ![polymorphism](http://i.imgur.com/anuvN9x.jpg)
