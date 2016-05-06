@@ -1,23 +1,6 @@
-## Artefatos Entregues
+* A iteração 1 foi uma iteração somente conceitual onde se formou o grupo, se debateu tema e iniciou-se o documento de visão.
 
-### Artefatos da Fase de Concepção
+## Artefatos Entregues
 
 - [[Documento de Visão]]
 - [[Casos de Uso]]
-- [[Especificação Suplementar]]
-- [[Glossário]]
-- [[Regras de Negócio]]
-- [[Plano de Iteração]]
-- [[Requisitos e Rastreabilidade]]
-- [[Plano de Gerenciamento de Configuração]]
-- [[Plano De Desenvolvimento De Software]]
-- [[Protótipos]]
-
-
-### Artefatos da Fase de Elaboração
-
-- [[Modelo de Domínio]]
-- [[Documento de Arquitetura]]
-- [Diagrama de sequência](Diagrama-de-sequência)
-- [Contratos de Operação](Contrato-de-Operação)
-- [[Diagrama De Classes]]
