@@ -1,11 +1,21 @@
-## Artefatos Entregues
+# Data: 18/04/2016 - 01/05/2016
 
-### Especificações
-* [[UC02---Editar-Funcionario]]
-* [[UC03---Consultar-Funcionario]]
+# Artefatos Entregues
+
+## Artefatos Da Fase De Concepção
+
+[[Protótipos]]
+
+## Especificações
+
 * [[UC04---Excluir-Funcionário]]
 * [[UC05---Desativar-Funcionário]]
 
-[[Documento de arquitetura]]
+# Artefatos Evoluídos
 
-[[Protótipos]]
+[[Documento de arquitetura]]
+[[Casos De Uso]]
+[[Regras De Negócio]]
+[[Diagrama de sequência]]
+[[Diagrama De Classes]]
+
