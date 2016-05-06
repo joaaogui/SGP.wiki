@@ -3,6 +3,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 03/04/2016|1.0|Criação diagramas|Alex Cortes Alves
+05/05/2016|1.1|Atualização dos diagramas| Alex Cortes Alves
 
 ## Adicionar Novo Evento
 ![](http://i.imgur.com/rfgxn4e.png)
