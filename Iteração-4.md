@@ -19,3 +19,6 @@
 * [[Diagrama de sequência]]
 * [[Diagrama De Classes]]
 
+# Casos De Uso Completados
+
+* UC01 - Cadastrar Usuário
