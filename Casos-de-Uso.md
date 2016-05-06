@@ -32,6 +32,16 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 
 ##2. Diagrama de Caso de Uso
 
+### Iteração 2
+
+![useCase1](http://i.imgur.com/FtKhELW.jpg)
+
+### Iteração 3
+
+![useCase2](http://i.imgur.com/c40JqaW.png)
+
+### Iteração 4
+
 ![Diagrama De Caso De Uso](http://i.imgur.com/m8AXyGl.png)
 
 ##3. Especificação dos Casos de Uso
