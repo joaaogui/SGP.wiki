@@ -14,8 +14,8 @@ Um conjunto de atividades e tarefas divididas por seqüências de tempo, com rec
 O documento mostrará o cronograma a ser seguido pelo grupo de forma abrangente, as atividades a serem executadas e os prazos das mesmas.
 
 ###Referências
-Documento de visão
-Modelo de Casos de Uso
+[[Documento de visão]]
+[[Casos de Uso]]
 
 ##Planejamento das iterações
 Cada iteração terá duração de 14 dias, resultando ao final o total de 7 iterações. 
