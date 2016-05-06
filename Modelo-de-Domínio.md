@@ -16,6 +16,8 @@ O técnico administrativo é responsável por manter os funcionários, registrar
 
 ### 1ª Iteração
 
-![Modelo de Domínio (V1)](http://i.imgur.com/VaxVvtf.jpg)
+* Iteração Conceitual.
 
 ### 2ª Iteração
+
+![Modelo de Domínio (V1)](http://i.imgur.com/VaxVvtf.jpg)
