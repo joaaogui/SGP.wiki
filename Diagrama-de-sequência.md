@@ -4,11 +4,14 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 03/04/2016|1.0|Criação diagramas|Alex Cortes Alves
 
-## Adicionar Funcionário
-![](http://i.imgur.com/XdjJxc4.png)
+## Adicionar Novo Evento
+![](http://i.imgur.com/rfgxn4e.png)
 
 ## Lançar Evento
-![](http://i.imgur.com/kR3fnTV.png)
+![](http://i.imgur.com/J3IahuY.png)
 
 ## Gerar Folha de Ponto
-![](http://i.imgur.com/gymvWYf.png)
+![](http://i.imgur.com/Rl4YG3C.png)
+
+## Gerar Listagem de Funcionários
+![](http://i.imgur.com/LH0rywR.png)
