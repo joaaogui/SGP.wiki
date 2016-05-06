@@ -5,6 +5,7 @@ Casos De Uso
 |------|----|---------|-----|
 |29/03/2016|1.0|Criação do Documento|Cristiano Costa|
 |3/04/2016|1.1|Corrigindo erros e atualizando documento|João Guilherme|
+|5/05/2016|1.2|Atualizando diagrama de caso de uso|
 
 ##1. Introdução
 
@@ -31,7 +32,7 @@ O sistema em questão possui apenas um ator, sendo representado pelo **Técnico 
 
 ##2. Diagrama de Caso de Uso
 
-![Diagrama De Caso De Uso](http://i.imgur.com/neANBUb.png)
+![Diagrama De Caso De Uso](http://i.imgur.com/m8AXyGl.png)
 
 ##3. Especificação dos Casos de Uso
 
