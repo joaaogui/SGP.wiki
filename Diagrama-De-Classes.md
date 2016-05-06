@@ -5,6 +5,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |03/04/2016|1.0| Diagrama Inicial |Cristiano Costa|
+|26/04/2016|2.0| Diagrama de Classe v2 |Cristiano Costa|
 
 ## Finalidade
 
@@ -16,3 +17,7 @@ Um diagrama de classes é apresentado como um conjunto de elementos do modelo de
 ### Iteração 1:
 
 ![ClassDiagram](http://i.imgur.com/tl2Tpb8.jpg)
+
+### Iteração 3:
+
+![ClassDiagram](http://i.imgur.com/4bys77G.jpg)
