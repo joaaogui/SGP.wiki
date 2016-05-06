@@ -13,9 +13,9 @@
 
 # Artefatos Evoluídos
 
-[[Documento de arquitetura]]
-[[Casos De Uso]]
-[[Regras De Negócio]]
-[[Diagrama de sequência]]
-[[Diagrama De Classes]]
+* [[Documento de arquitetura]]
+* [[Casos De Uso]]
+* [[Regras De Negócio]]
+* [[Diagrama de sequência]]
+* [[Diagrama De Classes]]
 
