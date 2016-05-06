@@ -14,10 +14,15 @@ Os diagramas de classes mostram a estrutura estática do modelo, principalmente 
 Um diagrama de classes é apresentado como um conjunto de elementos do modelo declarativos (estáticos) - como classes, pacotes e seus relacionamentos - que são conectados entre si e a seu conteúdo como um gráfico. Os diagramas de classe podem ser organizados em (e pertencentes a) pacotes, mostrando apenas o que é relevante em um determinado pacote.
 
 ## Diagrama de Classe
+
 ### Iteração 1:
+
+Iteração inicial.
+
+### Iteração 2:
 
 ![ClassDiagram](http://i.imgur.com/tl2Tpb8.jpg)
 
-### Iteração 3:
+### Iteração 4:
 
 ![ClassDiagram](http://i.imgur.com/4bys77G.jpg)
