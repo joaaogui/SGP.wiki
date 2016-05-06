@@ -53,4 +53,14 @@ A seguir é detalhada a função de cada uma das camadas do MVC
 * O sistema deve ser desenvolvido com a linguagem Java 
 * O sistema deve utilizar o banco de dados MySQL.
 
-# 4. Visão de Casos de Uso
+# 4. Comunicação dos Pacotes
+
+![comunicacao-pacotes](http://i.imgur.com/efnYNnR.png)
+
+A **View** contém os componentes gráficos do sistema e se comunicam com as classes da camada _Controller_.
+
+A **Controller** contém as classes que  pode se comunicar com todas as classes das outras camadas, formando uma comunicação com a View, DAO e Model.
+
+A **Model**tem as classes correspondentes ao domínio , e obtém as regras de negócio . Se comunica com a  camada **Controller** 
+
+A **DAO** contém as classes de comunicação com o banco de dados.
