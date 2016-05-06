@@ -17,7 +17,7 @@ Um diagrama de classes é apresentado como um conjunto de elementos do modelo de
 
 ### Iteração 1:
 
-Iteração inicial.
+* Iteração conceitual.
 
 ### Iteração 2:
 
