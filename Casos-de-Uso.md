@@ -5,7 +5,7 @@ Casos De Uso
 |------|----|---------|-----|
 |29/03/2016|1.0|Criação do Documento|Cristiano Costa|
 |3/04/2016|1.1|Corrigindo erros e atualizando documento|João Guilherme|
-|5/05/2016|1.2|Atualizando diagrama de caso de uso|
+|5/05/2016|1.2|Atualizando diagrama de caso de uso|Alex Alves|
 
 ##1. Introdução
 
