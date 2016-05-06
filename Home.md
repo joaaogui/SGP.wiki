@@ -24,6 +24,11 @@
 - [Contratos de Operação](Contrato-de-Operação)
 - [[Diagrama De Classes]]
 
+## Padrões de Projeto
+
+- [[GRASP]]
+- [[GoF]]
+
 ### Equipe do projeto:
 
 Membro|Usuário no git
