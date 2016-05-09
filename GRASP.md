@@ -3,7 +3,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |04/05/2016|1.0| Definição dos Padrões GRASP |Cristiano Costa|
-|05/05/2016|1.0| Adicionando Digrama de Sequencia - Criador |Cristiano Costa|
+|05/05/2016|1.1| Adicionando Digrama de Sequencia - Criador |Cristiano Costa|
+|05/05/2016|1.2| Corrigindo diagrama polimorfismo |Cristiano Costa|
 
 ### Diagrama de Classes
 
@@ -33,4 +34,4 @@ A classe que descreve o evento é responsável para o cálculo de dias de abono 
 
 Devido ao fato de ter diferentes eventos com comportamentos semelhantes, foi interessante uma modelagem ao qual é possível aplica o conceito, padrão de **polimorfismo**.
 
-![polymorphism](http://i.imgur.com/anuvN9x.jpg)
+![polymorphism](http://i.imgur.com/SuRj45j.jpg)
