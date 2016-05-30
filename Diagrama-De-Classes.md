@@ -6,6 +6,7 @@
 |----|------|---------|-----|
 |03/04/2016|1.0| Diagrama Inicial |Cristiano Costa|
 |26/04/2016|2.0| Diagrama de Classe v2 |Cristiano Costa|
+|16/05/2016|3.0| Diagrama de Classe v3 |Cristiano Costa|
 
 ## Finalidade
 
