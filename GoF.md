@@ -18,3 +18,13 @@
 ## Implementação 
 
 ![implementaçãoSingleton](http://i.imgur.com/b0GLbmW.png)
+
+# Strategy
+
+## Intenção
+
+Criar uma Strategy para cada variante e fazer com que o método delegue o algoritmo para uma instância de Strategy.
+
+## Modelagem
+
+![modelagem](http://i.imgur.com/OIJ047w.png)
