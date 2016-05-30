@@ -26,3 +26,7 @@ Um diagrama de classes é apresentado como um conjunto de elementos do modelo de
 ### Iteração 4:
 
 ![ClassDiagram](http://i.imgur.com/qGzNxqE.jpg)
+
+### Iteração 5:
+
+![ClassDiagram](http://i.imgur.com/DnX4CoR.jpg)
