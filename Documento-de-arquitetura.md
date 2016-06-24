@@ -70,6 +70,7 @@ No pacote Model estarão as classes que representaram as entidades da aplicaçã
 No pacote DAO estarão as classes responsáveis pela comunicação entre a aplicação e o Banco de Dados.
 Para realização das interações entre o que o usuário, este faz alguma solicitação ao aplicativo, essas solicitações são recebidas pela View, passadas para a Controller, que é a intermediadora, e leva para a Model para tentar gerar o objeto. Obtendo sucesso, a Controller entra em contato com a DAO para esta entrar em contato com o Banco de Dados para efetivar as alterações da Model na base de dados.
 
+## 5.1 Visão Geral
 ![comunicacao-pacotes](http://i.imgur.com/efnYNnR.png)
 
 A **View** contém os componentes gráficos do sistema e se comunicam com as classes da camada _Controller_.
