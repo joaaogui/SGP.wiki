@@ -55,7 +55,20 @@ A seguir é detalhada a função de cada uma das camadas do MVC
 * O sistema deve ser desenvolvido com a linguagem Java 
 * O sistema deve utilizar o banco de dados MySQL.
 
-# 4. Comunicação dos Pacotes
+# 4. Diagrama De Classes 
+
+## 4.1 Geral
+
+![ClassDiagram](http://i.imgur.com/4bys77G.jpg)
+
+# 5. Visão Lógica
+
+A visualização lógica do aplicativo é composta de quatro pacotes principais, sendo eles: View, Model, Controller e DAO.
+No pacote View estarão as classes para os formulários utilizados, como criação e alteração de usuário e eventos, as classes de exibição de listagens, geração de PDF, as classes para menus e busca de funcionários.
+No pacote Controller estarão as classes responsáveis por integrar as telas da interface ao sistema do aplicativo, gerenciando os registros de usuários e eventos.
+No pacote Model estarão as classes que representaram as entidades da aplicação, ou seja, classes representando um usuário e os eventos.
+No pacote DAO estarão as classes responsáveis pela comunicação entre a aplicação e o Banco de Dados.
+Para realização das interações entre o que o usuário, este faz alguma solicitação ao aplicativo, essas solicitações são recebidas pela View, passadas para a Controller, que é a intermediadora, e leva para a Model para tentar gerar o objeto. Obtendo sucesso, a Controller entra em contato com a DAO para esta entrar em contato com o Banco de Dados para efetivar as alterações da Model na base de dados.
 
 ![comunicacao-pacotes](http://i.imgur.com/efnYNnR.png)
 
@@ -66,9 +79,3 @@ A **Controller** contém as classes que  pode se comunicar com todas as classes 
 A **Model**tem as classes correspondentes ao domínio , e obtém as regras de negócio . Se comunica com a  camada **Controller** 
 
 A **DAO** contém as classes de comunicação com o banco de dados.
-
-# 5. Diagrama De Classes 
-
-## 5.1 Geral
-
-![ClassDiagram](http://i.imgur.com/4bys77G.jpg)
