@@ -84,4 +84,4 @@ A **DAO** contém as classes de comunicação com o banco de dados.
 # 6. Visão de Implementação
 ## 6.1 Model
 Na visão geral do pacote model encontra-se as classes de domínio do sistema. Para sua composição foram utilizados os padrões **Decorator** para adição dinâmica dos tipos de eventos e o padrão **Strategy** para seleção em tempo de execução do tipo de geração da folha de ponto.
-Pode-se visualizar este modelo em [Diagrama de Classes](https://github.com/joaaogui/Desenho/wiki/Documento-de-arquitetura/diagrama-de-classes) 
+Pode-se visualizar este modelo em [Diagrama de Classes](https://github.com/joaaogui/Desenho/wiki/Documento-de-arquitetura#4-diagrama-de-classes) 
