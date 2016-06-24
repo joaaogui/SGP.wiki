@@ -3,6 +3,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/04/2016|1.0|Criação do documento|João Guilherme
+24/06/2016|2.0|Atualização|Cristiano Costa
 
 # 1. Introdução
 
@@ -47,6 +48,7 @@ A seguir é detalhada a função de cada uma das camadas do MVC
 
 **DAO:**  DAO é responsável por gravar e ler os dados diferente da  Model, a qual é  responsável por pedir para alguém que o faça.
 
+![mvcd](http://i.imgur.com/Zc3cya7.jpg)
  
 #  3. Metas e Restrições de Arquitetura
 
