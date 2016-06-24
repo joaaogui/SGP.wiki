@@ -59,7 +59,7 @@ A seguir é detalhada a função de cada uma das camadas do MVC
 
 ## 4.1 Geral
 
-![ClassDiagram](http://i.imgur.com/4bys77G.jpg)
+![ClassDiagram](http://i.imgur.com/skMVRNZ.png)
 
 # 5. Visão Lógica
 
