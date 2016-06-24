@@ -23,6 +23,7 @@
 - [Diagrama de sequência](Diagrama-de-sequência)
 - [Contratos de Operação](Contrato-de-Operação)
 - [[Diagrama De Classes]]
+- [[Memórias Técnicas]]
 
 ## Padrões de Projeto
 
