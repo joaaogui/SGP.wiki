@@ -87,3 +87,18 @@ Na visão geral do pacote model encontra-se as classes de domínio do sistema. P
 Pode-se visualizar este modelo em [Diagrama de Classes](https://github.com/joaaogui/Desenho/wiki/Documento-de-arquitetura#4-diagrama-de-classes) 
 
 ## 6.2 Controller
+
+# 7. Visão De Implantação
+
+O SGP será utilizado nos computadores administrativos do centro educacional, os quais utilizam o sistema operacional _Windows 7 Ultimate_. 
+
+OBS: Para a execução do SGP, é necessária a instalação do _Java Virtual Machine (JVM)_ e do banco de dados MySQL nas máquinas.
+
+Para a execução da aplicação serão seguidos os seguintes passos, como mostrado na imagem a seguir:
+
+* Existirá um atalho na área de trabalho de cada computador, chamado SGP, com o logo da aplicação.
+* Esse atalho redireciona para um arquivo _.bat_, o qual contem o código que inicia a aplicação.
+* Depois de executado o _.bat_ o  _Java Virtual Machine (JVM)_, mais especificamente na versão 1.8, entra em ação, executando o SGP.jar, sendo esse a aplicação em si.
+* Depois da .jar rodando, ele acessa a base de dados do SGP, sendo ela o MySQL.
+
+![](http://i.imgur.com/wMC31UB.png)
