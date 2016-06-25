@@ -87,6 +87,15 @@ Na visão geral do pacote model encontra-se as classes de domínio do sistema. P
 Pode-se visualizar este modelo em [Diagrama de Classes](https://github.com/joaaogui/Desenho/wiki/Documento-de-arquitetura#4-diagrama-de-classes) 
 
 ## 6.2 Controller
+Para o pacote controller 
+
+## 6.3 View
+O pacote view encontram-se as classes responsáveis pela apresentação da aplicação ao usuário, realiza as operações descritas pelas classes controllers.
+![view](http://i.imgur.com/D0GUccY.jpg)
+
+## 6.4 DAO
+A seguir a diagramação das classes referentes à camada DAO, responsável para a persistência no banco. Neste pacote foi implementado o padrão de projeto **Singleton** ao qual permite apenas uma instância a cada conexão.
+![dao](http://i.imgur.com/o771vg8.jpg)
 
 # 7. Visão De Implantação
 
