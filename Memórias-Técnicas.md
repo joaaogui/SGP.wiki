@@ -12,9 +12,9 @@
 
 ## **Memória Técnica 2 - Demanda de adição de novos tipos de evento**
 
-Fator de Significância Arquitetural: Considerando o SGP, existem vários tipos de eventos , como abono. férias e greve, porém, além dos eventos pré definidos na criação do sistema, pode vir a ocorrer a criação de novos tipos de eventos caso exista a mudança de lei, ou mudança de gestão no administrativo em questão, portanto é necessário uma forma de criar novos eventos, sem que seja necessário um retrabalho em relação á código e em relação a adição.
+**Fator de Significância Arquitetural:** Considerando o SGP, existem vários tipos de eventos , como abono. férias e greve, porém, além dos eventos pré definidos na criação do sistema, pode vir a ocorrer a criação de novos tipos de eventos caso exista a mudança de lei, ou mudança de gestão no administrativo em questão, portanto é necessário uma forma de criar novos eventos, sem que seja necessário um retrabalho em relação á código e em relação a adição.
 
-Solução: Para resolver o problema supracitado, o padrão comportamental _Decorator_ surge como forte alternativa, já que as classes decoradoras oferecem uma alternativa flexível ao uso de herança para estender uma funcionalidade. Além disso, com ele será possível agregar responsabilidades adicionais a um objeto dinamicamente, exatamente a necessidade supracitada.
+**Solução:** Para resolver o problema supracitado, o padrão comportamental _Decorator_ surge como forte alternativa, já que as classes decoradoras oferecem uma alternativa flexível ao uso de herança para estender uma funcionalidade. Além disso, com ele será possível agregar responsabilidades adicionais a um objeto dinamicamente, exatamente a necessidade supracitada.
 
 
 **Pendências:** Não se aplicam.
