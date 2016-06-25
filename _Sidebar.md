@@ -22,4 +22,8 @@
 - [Contratos de Operação](Contrato-de-Operação)
 - [[Diagrama De Classes]]
 
+## Padrões de Projeto
+
+- [[GRASP]]
+- [[GoF]]
 - [[Memórias Técnicas]]
