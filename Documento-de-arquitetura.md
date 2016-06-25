@@ -87,7 +87,8 @@ Na visão geral do pacote model encontra-se as classes de domínio do sistema. P
 Pode-se visualizar este modelo em [Diagrama de Classes](https://github.com/joaaogui/Desenho/wiki/Documento-de-arquitetura#4-diagrama-de-classes) 
 
 ## 6.2 Controller
-Para o pacote controller 
+Para o pacote controller estão descritas as classes responsáveis pelas ações aos solicitadas pela View e que realiza a conexão entre ou outros pacotes de classes, DAO e Model.
+![controller](http://i.imgur.com/FADfKoK.jpg)
 
 ## 6.3 View
 O pacote view encontram-se as classes responsáveis pela apresentação da aplicação ao usuário, realiza as operações descritas pelas classes controllers.
