@@ -98,7 +98,13 @@ O pacote view encontram-se as classes responsáveis pela apresentação da aplic
 A seguir a diagramação das classes referentes à camada DAO, responsável para a persistência no banco. Neste pacote foi implementado o padrão de projeto **Singleton** ao qual permite apenas uma instância a cada conexão.
 ![dao](http://i.imgur.com/o771vg8.jpg)
 
-# 7. Visão De Implantação
+# 7. Visão De Dados
+
+Na visão de dados é apresentado o modelo lógico relacional utilizado no SGP.
+Para a persistência no banco de dados foi utilizado o framework Hibernate, este framework em sua lógica utiliza dos padrões **Proxy**, **Domain Model** e **Factory**.
+![db](http://i.imgur.com/bbAOQfE.png)
+
+# 8. Visão De Implantação
 
 O SGP será utilizado nos computadores administrativos do centro educacional, os quais utilizam o sistema operacional _Windows 7 Ultimate_. 
 
